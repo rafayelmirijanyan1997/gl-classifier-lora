@@ -2,6 +2,7 @@
 
     python -m baselines.prompting --mode zero
     python -m baselines.prompting --mode few
+    python -m baselines.prompting --mode ft --adapter <adapter folder>
 """
 
 import argparse
@@ -15,10 +16,13 @@ from glc.prompts import build_messages, parse_answer, pick_shots
 MODEL = "unsloth/Llama-3.2-1B-Instruct"   # same weights as Meta's, no access request needed
 
 
-def generate(conversations, batch_size=32):
+def generate(conversations, batch_size=32, adapter=None):
     tok = AutoTokenizer.from_pretrained(MODEL, padding_side="left")
     tok.pad_token = tok.pad_token or tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.float16, device_map="cuda")
+    if adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, adapter)
     replies = []
     for i in range(0, len(conversations), batch_size):
         batch = tok.apply_chat_template(conversations[i:i + batch_size], add_generation_prompt=True,
@@ -32,21 +36,20 @@ def generate(conversations, batch_size=32):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["zero", "few"], required=True)
+    parser.add_argument("--mode", choices=["zero", "few", "ft"], required=True)
+    parser.add_argument("--adapter", help="folder with a trained LoRA adapter (for --mode ft)")
     args = parser.parse_args()
 
     test = load_split("test")
     shots = pick_shots(load_split("train")) if args.mode == "few" else None
     conversations = [build_messages(d, shots) for d in test["description"]]
-    replies = generate(conversations)
+    replies = generate(conversations, adapter=args.adapter)
 
-    # TODO 1: preds = parse_answer of each reply, using "" when it returns None
+
     preds = [parse_answer(r) or "" for r in replies]
+
     
-    
-    # TODO 2: save_preds(f"{args.mode}_shot", test, preds); print accuracy, macro-F1,
-    #         and the invalid rate (share of preds that are "")
-    #         plus print 5 replies that were invalid, so you can see what the model said
+
     preds = [parse_answer(r) or "" for r in replies]
     save_preds(f"{args.mode}_shot", test, preds)
     test_scores = score(test["account"], preds)
