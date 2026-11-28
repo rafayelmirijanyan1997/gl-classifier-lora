@@ -21,13 +21,23 @@ ACCOUNTS = [
     (6400, "Marketing and Advertising"),
     (6450, "Travel Expenses"),
     (6500, "Professional Fees"),
+    # Repairs and Maintenance: fixing or upkeep of the office or equipment:
+    #   plumbers, HVAC, electricians, janitorial, Home Depot / Lowe's.
+    # Office Supplies: things used up at a desk: paper, ink, Staples, Amazon Marketplace.
+
     (6550, "Repairs and Maintenance"),
     (6600, "Telephone and Internet"),
-    (6650, "Depreciation Expense"),
+    (6650, "Meals and Entertainment"),
     (6700, "Bank Fees"),
+
+    # Vehicle Expenses: costs of a vehicle the company owns or leases:
+    #   fuel, car washes, registration/DMV, auto repair shops, tolls on the company car.
+    # Travel: Ground Transport: getting around on a trip, with no company vehicle:
+    #   Uber/Lyft rides, rental cars, taxis, airport parking, trains.
+
     (6750, "Vehicle Expenses"),
     (6800, "Training and Education"),
-    (6850, "Miscellaneous Expenses"),
+    (6850, "Cloud Hosting"),
 ]
 ACCOUNT_NAMES = [name for _, name in ACCOUNTS]
 ACCOUNT_IDS = {name: account_id for account_id, name in ACCOUNTS}
