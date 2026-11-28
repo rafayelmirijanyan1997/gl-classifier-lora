@@ -3,6 +3,18 @@
     python -m data.generate
 """
 
+import random
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+# Support both `python data/generate.py` and `python -m data.generate`.
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from glc.accounts import ACCOUNT_NAMES
+
 # account -> list of (merchant, [statement descriptions])
 CATALOG = {
 
@@ -14,51 +26,51 @@ CATALOG = {
         ("EBAY", ["EBAY SELLER PAYMENT", "EBAY PAYOUT"]),
         ("WALMART", ["WALMART MARKETPLACE", "WMT MARKETPLACE PAYOUT"]),
         ("ETSY", ["ETSY DEPOSIT", "ETSY SELLER PAYMENT"]),
-        ("SQUARE", ["SQ *CUSTOMER PAYMENT", "SQUARE TRANSFER"]),
-        ("PAYPAL", ["PAYPAL TRANSFER", "PAYPAL CUSTOMER PAYMENT"]),
+        ("SQUARE", ["SQUARE INC DEPOSIT", "SQUARE TRANSFER"]),
+        ("PAYPAL", ["PAYPAL TRANSFER", "PAYPAL INST XFER"]),
     ],
 
     # 4100
     "Service Revenue": [
-        ("STRIPE", ["STRIPE SERVICE PAYMENT", "STRIPE PAYOUT"]),
-        ("PAYPAL", ["PAYPAL SERVICE PAYMENT", "PAYPAL TRANSFER"]),
-        ("SQUARE", ["SQ SERVICE PAYMENT", "SQUARE DEPOSIT"]),
+        ("ACME CORP", ["ACME CORP INV 1043", "ACME CORPORATION"]),
+        ("BRIGHTPATH", ["BRIGHTPATH LLC INV 2210", "BRIGHTPATH LLC"]),
+        ("NORTHWIND", ["NORTHWIND TRADERS INV 877", "NORTHWIND TRADERS"]),
         ("QUICKBOOKS", ["QB PAYMENT DEPOSIT", "INTUIT PAYMENT"]),
         ("FRESHBOOKS", ["FRESHBOOKS PAYMENT", "FRESHBOOKS DEPOSIT"]),
-        ("ZOHO", ["ZOHO INVOICE PAYMENT", "ZOHO PAYOUT"]),
-        ("WISE", ["WISE BUSINESS TRANSFER", "WISE PAYMENT RECEIVED"]),
-        ("CLIENT PAYMENT", ["CLIENT ACH PAYMENT", "CUSTOMER PAYMENT RECEIVED"]),
+        ("ZOHO", ["ZOHO CORP", "ZOHO PAYOUT"]),
+        ("WISE", ["WISE BUSINESS TRANSFER", "WISE INC"]),
+        ("BLUE HARBOR", ["BLUE HARBOR GROUP INV 3301", "BLUE HARBOR GROUP"]),
     ],
 
     # 5000
     "Cost of Goods Sold": [
-        ("WHOLESALE CENTRAL", ["WHOLESALE CENTRAL", "WHOLESALE PURCHASE"]),
+        ("WHOLESALE CENTRAL", ["WHOLESALE CENTRAL", "PACIFIC SUPPLY CO"]),
         ("COSTCO", ["COSTCO WHOLESALE", "COSTCO BUSINESS"]),
-        ("SAM'S CLUB", ["SAMS CLUB PURCHASE", "SAMS CLUB WHOLESALE"]),
-        ("GRAINGER", ["GRAINGER INDUSTRIAL", "WW GRAINGER"]),
+        ("SAM'S CLUB", ["SAMS CLUB #6612", "SAMS CLUB WHOLESALE"]),
+        ("SYSCO", ["SYSCO FOODS", "SYSCO CORP"]),
         ("U-LINE", ["ULINE SUPPLIES", "U-LINE ORDER"]),
         ("GLOBAL INDUSTRIAL", ["GLOBAL INDUSTRIAL", "GLOBAL IND SUPPLY"]),
         ("RESTAURANT DEPOT", ["RESTAURANT DEPOT", "RD WHOLESALE"]),
-        ("FEDEX SUPPLY", ["FEDEX SUPPLY CHARGE", "FEDEX SHIPPING"]),
+        ("ALIBABA", ["ALIBABA.COM", "ALIEXPRESS ORDER"]),
     ],
 
     # 6000
     "Salaries and Wages": [
         ("ADP", ["ADP PAYROLL", "ADP WAGE PAYMENT"]),
-        ("GUSTO", ["GUSTO PAYROLL", "GUSTO SALARY PAYMENT"]),
+        ("GUSTO", ["GUSTO PAYROLL", "GUSTO NET PAY"]),
         ("PAYCHEX", ["PAYCHEX PAYROLL", "PAYCHEX DIRECT DEPOSIT"]),
         ("QUICKBOOKS", ["QB PAYROLL", "INTUIT PAYROLL"]),
-        ("RIPPLING", ["RIPPLING PAYROLL", "RIPPLING SALARY"]),
+        ("RIPPLING", ["RIPPLING PAYROLL", "RIPPLING NET PAY"]),
         ("WORKDAY", ["WORKDAY PAYROLL", "WORKDAY PAYMENT"]),
         ("PAYLOCITY", ["PAYLOCITY PAYROLL", "PAYLOCITY WAGES"]),
-        ("MANUAL PAYROLL", ["EMPLOYEE PAYROLL", "SALARY PAYMENT"]),
+        ("JUSTWORKS", ["JUSTWORKS PAYROLL", "JUSTWORKS INC"]),
     ],
 
     # 6050
     "Payroll Taxes": [
-        ("IRS", ["IRS USATAXPYMT", "IRS PAYROLL TAX"]),
-        ("FTB", ["CA FTB TAX PAYMENT", "FRANCHISE TAX BOARD"]),
-        ("EDD", ["CA EDD DEBIT", "EDD PAYROLL TAX"]),
+        ("IRS", ["IRS USATAXPYMT", "US TREASURY EFTPS"]),
+        ("NY DTF", ["NYS DTF WT", "NYS DTF WITHHOLDING"]),
+        ("EDD", ["CA EDD DEBIT", "EDD DEPTAX"]),
         ("ADP", ["ADP TAX PAYMENT", "ADP TAX WITHDRAWAL"]),
         ("GUSTO", ["GUSTO TAX PAYMENT", "GUSTO TAX DEBIT"]),
         ("PAYCHEX", ["PAYCHEX TAX PAYMENT", "PAYCHEX TAX DEBIT"]),
@@ -68,48 +80,48 @@ CATALOG = {
 
     # 6100
     "Rent": [
-        ("GREYSTAR", ["GREYSTAR RENT PAYMENT", "GREYSTAR MANAGEMENT"]),
-        ("CBRE", ["CBRE PROPERTY RENT", "CBRE LEASE PAYMENT"]),
+        ("GREYSTAR", ["GREYSTAR MGMT", "GREYSTAR MANAGEMENT"]),
+        ("CBRE", ["CBRE INC", "CBRE GROUP"]),
         ("JLL", ["JLL PROPERTY MANAGEMENT", "JONES LANG LASALLE"]),
-        ("AVALON", ["AVALON RENT PAYMENT", "AVALONBAY COMMUNITIES"]),
-        ("EQUITY RESIDENTIAL", ["EQR RENT PAYMENT", "EQUITY RESIDENTIAL"]),
-        ("PROLOGIS", ["PROLOGIS RENT", "PROLOGIS PROPERTY"]),
-        ("SIMON PROPERTY", ["SIMON PROPERTY RENT", "SIMON MALL PAYMENT"]),
-        ("PROPERTY MANAGEMENT", ["MONTHLY RENT PAYMENT", "COMMERCIAL LEASE"]),
+        ("AVALON", ["AVALONBAY", "AVALONBAY COMMUNITIES"]),
+        ("EQUITY RESIDENTIAL", ["EQR PROPERTIES", "EQUITY RESIDENTIAL"]),
+        ("PROLOGIS", ["PROLOGIS LP", "PROLOGIS INC"]),
+        ("SIMON PROPERTY", ["SIMON PROPERTY GROUP", "SIMON PROPERTY"]),
+        ("HARBOR PROPERTIES", ["HARBOR PROPERTIES LLC RENT", "HARBOR PROPERTIES LLC"]),
     ],
 
     # 6200
     "Software Subscriptions": [
-        ("MICROSOFT", ["MSFT*365 SUBSCRIPTION", "MICROSOFT 365"]),
-        ("ADOBE", ["ADOBE CREATIVE CLOUD", "ADOBE SUBSCRIPTION"]),
-        ("SLACK", ["SLACK TECHNOLOGIES", "SLACK SUBSCRIPTION"]),
-        ("ZOOM", ["ZOOM.US SUBSCRIPTION", "ZOOM VIDEO"]),
-        ("NOTION", ["NOTION LABS", "NOTION SUBSCRIPTION"]),
-        ("CANVA", ["CANVA PRO", "CANVA SUBSCRIPTION"]),
-        ("SALESFORCE", ["SALESFORCE.COM", "SFDC SUBSCRIPTION"]),
-        ("ASANA", ["ASANA SUBSCRIPTION", "ASANA.COM"]),
+        ("MICROSOFT", ["MSFT *MICROSOFT 365", "MICROSOFT 365"]),
+        ("ADOBE", ["ADOBE CREATIVE CLOUD", "ADOBE *ACROPRO"]),
+        ("SLACK", ["SLACK TECHNOLOGIES", "SLACK T02AB3CD"]),
+        ("ZOOM", ["ZOOM.US 888-799-9666", "ZOOM VIDEO"]),
+        ("NOTION", ["NOTION LABS", "NOTION.SO"]),
+        ("CANVA", ["CANVA PRO", "CANVA* I0412"]),
+        ("SALESFORCE", ["SALESFORCE.COM", "SALESFORCE INC"]),
+        ("ASANA", ["ASANA INC", "ASANA.COM"]),
     ],
 
     # 6250
     "Office Supplies": [
         ("STAPLES", ["STAPLES STORE", "STAPLES.COM"]),
         ("OFFICE DEPOT", ["OFFICE DEPOT", "ODP BUSINESS"]),
-        ("AMAZON", ["AMAZON OFFICE SUPPLIES", "AMZN BUSINESS"]),
-        ("WALMART", ["WALMART OFFICE", "WALMART.COM"]),
-        ("TARGET", ["TARGET STORE", "TARGET OFFICE SUPPLIES"]),
+        ("AMAZON", ["AMZN MKTP US*2K4AB1C", "AMZN BUSINESS"]),
+        ("WALMART", ["WAL-MART #2281", "WALMART.COM"]),
+        ("TARGET", ["TARGET STORE", "TARGET 00021412"]),
         ("BEST BUY", ["BEST BUY BUSINESS", "BESTBUY.COM"]),
-        ("QUILL", ["QUILL.COM ORDER", "QUILL OFFICE SUPPLIES"]),
-        ("U-LINE", ["ULINE OFFICE SUPPLIES", "ULINE ORDER"]),
+        ("QUILL", ["QUILL.COM", "QUILL CORP"]),
+        ("W.B. MASON", ["W B MASON CO", "WB MASON"]),
     ],
 
     # 6300
     "Utilities": [
         ("LADWP", ["LADWP BILL PAYMENT", "LOS ANGELES DWP"]),
-        ("SOUTHERN CALIFORNIA EDISON", ["SCE ELECTRIC BILL", "SCE PAYMENT"]),
+        ("SOUTHERN CALIFORNIA EDISON", ["SO CAL EDISON CO", "SCE PAYMENT"]),
         ("SOCALGAS", ["SOCALGAS PAYMENT", "SOUTHERN CALIF GAS"]),
-        ("WATER AUTHORITY", ["WATER BILL PAYMENT", "MUNICIPAL WATER"]),
-        ("AT&T", ["ATT UTILITY PAYMENT", "AT&T BUSINESS"]),
-        ("VERIZON", ["VERIZON BUSINESS", "VERIZON PAYMENT"]),
+        ("WATER AUTHORITY", ["SDCWA PAYMENT", "SAN DIEGO CTY WATER"]),
+        ("PG&E", ["PGANDE WEB ONLINE", "PG&E EZ-PAY"]),
+        ("CON EDISON", ["CON ED OF NY", "CONSOLIDATED EDISON"]),
         ("WASTE MANAGEMENT", ["WM WASTE SERVICES", "WASTE MANAGEMENT"]),
         ("REPUBLIC SERVICES", ["REPUBLIC SERVICES", "REPUBLIC WASTE"]),
     ],
@@ -120,7 +132,7 @@ CATALOG = {
         ("ALLSTATE", ["ALLSTATE INSURANCE", "ALLSTATE PREMIUM"]),
         ("GEICO", ["GEICO COMMERCIAL", "GEICO INSURANCE"]),
         ("PROGRESSIVE", ["PROGRESSIVE INSURANCE", "PROGRESSIVE COMMERCIAL"]),
-        ("HISCOX", ["HISCOX BUSINESS INSURANCE", "HISCOX PREMIUM"]),
+        ("HISCOX", ["HISCOX INC", "HISCOX PREMIUM"]),
         ("HARTFORD", ["HARTFORD INSURANCE", "HARTFORD PREMIUM"]),
         ("TRAVELERS", ["TRAVELERS INSURANCE", "TRAVELERS PREMIUM"]),
         ("LIBERTY MUTUAL", ["LIBERTY MUTUAL INS", "LIBERTY PREMIUM"]),
@@ -129,13 +141,13 @@ CATALOG = {
     # 6400
     "Marketing and Advertising": [
         ("GOOGLE", ["GOOGLE ADS", "GOOGLE*ADWORDS"]),
-        ("META", ["META ADS", "FACEBOOK ADVERTISING"]),
-        ("LINKEDIN", ["LINKEDIN ADS", "LINKEDIN MARKETING"]),
-        ("TIKTOK", ["TIKTOK ADS", "TIKTOK ADVERTISING"]),
-        ("MAILCHIMP", ["MAILCHIMP BILLING", "MAILCHIMP MARKETING"]),
-        ("HUBSPOT", ["HUBSPOT MARKETING", "HUBSPOT PAYMENT"]),
-        ("YELP", ["YELP ADVERTISING", "YELP BUSINESS"]),
-        ("CANVA", ["CANVA MARKETING", "CANVA DESIGN"]),
+        ("META", ["META ADS", "FACEBK *2QXR8"]),
+        ("LINKEDIN", ["LINKEDIN ADS", "LINKEDIN *P4TZ"]),
+        ("TIKTOK", ["TIKTOK ADS", "TIKTOK*BIZ"]),
+        ("MAILCHIMP", ["MAILCHIMP BILLING", "INTUIT *MAILCHIMP"]),
+        ("HUBSPOT", ["HUBSPOT INC", "HUBSPOT PAYMENT"]),
+        ("YELP", ["YELP INC", "YELP BUSINESS"]),
+        ("VISTAPRINT", ["VISTAPRINT", "VISTAPR*VISTAPRINT.COM"]),
     ],
 
     # 6450
@@ -152,26 +164,26 @@ CATALOG = {
 
     # 6500
     "Professional Fees": [
-        ("DELOITTE", ["DELOITTE CONSULTING", "DELOITTE PROFESSIONAL"]),
-        ("KPMG", ["KPMG ADVISORY", "KPMG SERVICES"]),
+        ("DELOITTE", ["DELOITTE CONSULTING", "DELOITTE LLP"]),
+        ("KPMG", ["KPMG ADVISORY", "KPMG LLP"]),
         ("PWC", ["PWC CONSULTING", "PRICEWATERHOUSECOOPERS"]),
-        ("EY", ["ERNST AND YOUNG", "EY PROFESSIONAL SERVICES"]),
-        ("LEGALZOOM", ["LEGALZOOM SERVICE", "LEGALZOOM.COM"]),
-        ("THOMSON REUTERS", ["THOMSON REUTERS", "TR LEGAL SERVICES"]),
-        ("ADP CONSULTING", ["ADP CONSULTING FEE", "ADP SERVICES"]),
-        ("LOCAL CPA", ["ACCOUNTING SERVICES", "CPA PROFESSIONAL FEE"]),
+        ("EY", ["ERNST AND YOUNG", "EY LLP"]),
+        ("LEGALZOOM", ["LEGALZOOM*ORDER", "LEGALZOOM.COM"]),
+        ("THOMSON REUTERS", ["THOMSON REUTERS", "THOMSON REUTERS WEST"]),
+        ("BENCH", ["BENCH ACCOUNTING", "BENCH.CO"]),
+        ("CHEN & ASSOCIATES", ["CHEN & ASSOCIATES CPA", "CHEN ASSOC CPA"]),
     ],
 
     # 6550
     "Repairs and Maintenance": [
-        ("HOME DEPOT", ["HOME DEPOT PURCHASE", "HOMEDEPOT.COM"]),
+        ("HOME DEPOT", ["THE HOME DEPOT #6612", "HOMEDEPOT.COM"]),
         ("LOWES", ["LOWES HOME IMPROVEMENT", "LOWES.COM"]),
         ("ACE HARDWARE", ["ACE HARDWARE STORE", "ACE HARDWARE"]),
-        ("GRAINGER", ["GRAINGER MAINTENANCE", "WW GRAINGER"]),
-        ("FASTENAL", ["FASTENAL COMPANY", "FASTENAL SUPPLIES"]),
-        ("SERVPRO", ["SERVPRO SERVICES", "SERVPRO REPAIR"]),
-        ("LOCAL PLUMBER", ["PLUMBING SERVICE", "PLUMBING REPAIR"]),
-        ("HVAC SERVICE", ["HVAC MAINTENANCE", "AIR CONDITIONING REPAIR"]),
+        ("GRAINGER", ["GRAINGER 0423", "WW GRAINGER"]),
+        ("FASTENAL", ["FASTENAL COMPANY", "FASTENAL CO01"]),
+        ("SERVPRO", ["SERVPRO SERVICES", "SERVPRO OF DOWNTOWN"]),
+        ("RAPID ROOTER", ["RAPID ROOTER PLUMBING", "RAPID ROOTER INC"]),
+        ("COOLAIR HVAC", ["COOLAIR HVAC INC", "COOLAIR MECHANICAL"]),
     ],
 
     # 6600
@@ -183,7 +195,7 @@ CATALOG = {
         ("SPECTRUM", ["SPECTRUM BUSINESS", "CHARTER COMMUNICATIONS"]),
         ("COX", ["COX BUSINESS INTERNET", "COX COMMUNICATIONS"]),
         ("FRONTIER", ["FRONTIER COMMUNICATIONS", "FRONTIER INTERNET"]),
-        ("GOOGLE FIBER", ["GOOGLE FIBER PAYMENT", "GOOGLE INTERNET"]),
+        ("GOOGLE", ["GOOGLE *FIBER", "GOOGLE FIBER"]),
     ],
 
     # 6650
@@ -192,10 +204,10 @@ CATALOG = {
         ("STARBUCKS", ["STARBUCKS STORE 1234", "STARBUCKS"]),
         ("DOORDASH", ["DOORDASH*ORDER", "DD *DOORDASH"]),
         ("CHIPOTLE", ["CHIPOTLE MEXICAN GRILL", "CHIPOTLE ONLINE"]),
-        ("MCDONALDS", ["MCDONALDS RESTAURANT", "MCDONALDS APP"]),
+        ("MCDONALDS", ["MCDONALD'S F1234", "MCDONALDS APP"]),
         ("PANERA", ["PANERA BREAD", "PANERA CAFE"]),
         ("GRUBHUB", ["GRUBHUB ORDER", "GRUBHUB.COM"]),
-        ("OLIVE GARDEN", ["OLIVE GARDEN RESTAURANT", "DARDEN RESTAURANTS"]),
+        ("OLIVE GARDEN", ["OLIVE GARDEN 0012", "DARDEN RESTAURANTS"]),
     ],
 
     # 6700
@@ -216,7 +228,7 @@ CATALOG = {
         ("CHEVRON", ["CHEVRON GAS", "CHEVRON SERVICE STATION"]),
         ("EXXON", ["EXXONMOBIL", "EXXON GAS"]),
         ("ARCO", ["ARCO GAS STATION", "ARCO FUEL"]),
-        ("AUTOZONE", ["AUTOZONE PURCHASE", "AUTOZONE.COM"]),
+        ("AUTOZONE", ["AUTOZONE #3012", "AUTOZONE.COM"]),
         ("O'REILLY", ["O REILLY AUTO PARTS", "ORLY AUTO"]),
         ("JIFFY LUBE", ["JIFFY LUBE SERVICE", "JIFFYLUBE"]),
         ("PEP BOYS", ["PEP BOYS AUTO", "PEPBOYS SERVICE"]),
@@ -224,37 +236,89 @@ CATALOG = {
 
     # 6800
     "Training and Education": [
-        ("UDEMY", ["UDEMY COURSE", "UDEMY.COM"]),
-        ("COURSERA", ["COURSERA SUBSCRIPTION", "COURSERA COURSE"]),
-        ("LINKEDIN LEARNING", ["LINKEDIN LEARNING", "LIL SUBSCRIPTION"]),
-        ("PLURALSIGHT", ["PLURALSIGHT TRAINING", "PLURALSIGHT.COM"]),
-        ("DATACAMP", ["DATACAMP SUBSCRIPTION", "DATACAMP.COM"]),
-        ("EDX", ["EDX COURSE PAYMENT", "EDX.ORG"]),
-        ("GENERAL ASSEMBLY", ["GENERAL ASSEMBLY COURSE", "GA TRAINING"]),
-        ("AWS TRAINING", ["AWS TRAINING", "AMAZON LEARNING"]),
+        ("UDEMY", ["UDEMY INC", "UDEMY.COM"]),
+        ("COURSERA", ["COURSERA.ORG", "COURSERA INC"]),
+        ("LINKEDIN", ["LINKEDIN LEARNING", "LNKD*LEARNING"]),
+        ("PLURALSIGHT", ["PLURALSIGHT LLC", "PLURALSIGHT.COM"]),
+        ("DATACAMP", ["DATACAMP INC", "DATACAMP.COM"]),
+        ("EDX", ["EDX INC", "EDX.ORG"]),
+        ("GENERAL ASSEMBLY", ["GENERAL ASSEMBLY", "GENERAL ASSEMB SPACE"]),
+        ("AMAZON", ["AWS TRAINING", "AWS SKILL BUILDER"]),
     ],
 
     # 6850
     "Cloud Hosting": [
-        ("AWS", ["AWS WEB SERVICES", "AMAZON AWS"]),
-        ("AZURE", ["MICROSOFT AZURE", "AZURE CLOUD"]),
-        ("GOOGLE CLOUD", ["GOOGLE CLOUD PLATFORM", "GCP BILLING"]),
+        ("AMAZON", ["AMAZON WEB SERVICES", "AWS.AMAZON.CO"]),
+        ("MICROSOFT", ["MICROSOFT AZURE", "MSFT *AZURE"]),
+        ("GOOGLE", ["GOOGLE CLOUD PLATFORM", "GOOGLE *CLOUD"]),
         ("DIGITALOCEAN", ["DIGITALOCEAN.COM", "DIGITAL OCEAN"]),
-        ("HEROKU", ["HEROKU CLOUD", "HEROKU PLATFORM"]),
-        ("CLOUDFLARE", ["CLOUDFLARE SERVICES", "CLOUDFLARE.COM"]),
-        ("LINODE", ["LINODE CLOUD HOSTING", "AKAMAI LINODE"]),
-        ("VULTR", ["VULTR CLOUD", "VULTR.COM"]),
+        ("HEROKU", ["HEROKU *A1B2C3", "HEROKU.COM"]),
+        ("CLOUDFLARE", ["CLOUDFLARE INC", "CLOUDFLARE.COM"]),
+        ("LINODE", ["LINODE.COM", "AKAMAI LINODE"]),
+        ("VULTR", ["VULTR HOLDINGS", "VULTR.COM"]),
     ],
 }
 
+TEMPLATES = [
+    "{name}",
+    "POS {name} {city} {state}",
+    "PURCHASE AUTHORIZED ON {date} {name} CARD {card}",
+    "ACH DEBIT {name}",
+    "RECURRING PAYMENT {name}",
+    "DEBIT CARD PURCHASE {name} {state}",
+]
+INCOME_TEMPLATES = ["{name}", "ACH CREDIT {name}", "DEPOSIT {name}", "REMOTE DEPOSIT {name}"]
+NO_REFUNDS = {"Product Revenue", "Service Revenue", "Salaries and Wages", "Payroll Taxes"}
+CITIES = ["SEATTLE", "LOS ANGELES", "NEW YORK", "AUSTIN", "CHICAGO", "DENVER", "BOSTON"]
+STATES = ["CA", "NY", "TX", "WA", "IL", "CO", "MA"]
 
+
+def render(name, rng, account=None):
+    """Put a merchant spelling into a random bank template."""
+    if account in ["Product Revenue", "Service Revenue"]:
+        template = rng.choice(INCOME_TEMPLATES)
+    else:
+        template = rng.choice(TEMPLATES)
+    date = f"{rng.randint(1, 12):02d}/{rng.randint(1, 28):02d}"
+    card = f"{rng.randint(0, 9)}{rng.randint(0, 9)}{rng.randint(0, 9)}{rng.randint(0, 9)}"
+    city = rng.choice(CITIES)
+    state = rng.choice(STATES)
+    return template.format(name=name, date=date, card=card, city=city, state=state)
+
+
+def add_noise(text, rng, is_refund):
+    """Make it look like a real statement."""
+
+
+    if is_refund:
+        text = "REFUND " + text
+
+    if rng.random() < 0.05:
+        text = text.lower()
+    return text
+
+
+def generate_rows(n_rows=8000, seed=42):
+    rng = random.Random(seed)
+    rows = []
+    for _ in range(n_rows):
+        account = rng.choice(ACCOUNT_NAMES)
+        merchant, spellings = rng.choice(CATALOG[account])
+        # Refunds happen on purchases, not on income or payroll.
+        is_refund = account not in NO_REFUNDS and rng.random() < 0.04
+        name = rng.choice(spellings)
+        if rng.random() < 0.2:
+            name = name[: rng.randint(8, max(8, len(name)))]
+        text = add_noise(render(name, rng, account), rng, is_refund)
+        # Ensure the text is not empty
+        if not text:
+            text = "UNKNOWN TRANSACTION"
+        rows.append({"description": text, "account": account, "merchant": merchant})
+
+    return pd.DataFrame(rows)
 
 if __name__ == "__main__":
-    from glc.accounts import ACCOUNT_NAMES
-    missing = set(ACCOUNT_NAMES) - set(CATALOG)
-    extra = set(CATALOG) - set(ACCOUNT_NAMES)
-    print("missing accounts:", missing or "none")
-    print("misspelled accounts:", extra or "none")
-    for account, merchants in CATALOG.items():
-        flag = "" if len(merchants) >= 8 else "  <- needs more"
-        print(f"{len(merchants):3d}  {account}{flag}")
+    df = generate_rows()
+    print(len(df), "rows")
+    print(df.sample(15, random_state=1).to_string())
+    print(df["account"].value_counts())
