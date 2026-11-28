@@ -1,0 +1,2 @@
+name,rank,epochs,lr,trainable_params,train_minutes,final_val_loss
+r16,16,2,0.0002,11272192,12.6,0.4495

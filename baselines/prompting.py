@@ -39,24 +39,23 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=["zero", "few", "ft"], required=True)
     parser.add_argument("--adapter", help="folder with a trained LoRA adapter (for --mode ft)")
+    parser.add_argument("--split", choices=["val", "test"], default="test",
+                        help="val to compare variants; test only for the final pick")
     args = parser.parse_args()
 
-    test = load_split("test")
+    test = load_split(args.split)  # named "test" below, but holds whichever split you chose
     shots = pick_shots(load_split("train")) if args.mode == "few" else None
     conversations = [build_messages(d, shots) for d in test["description"]]
     replies = generate(conversations, adapter=args.adapter)
 
 
     preds = [parse_answer(r) or "" for r in replies]
-
-    
-
-    preds = [parse_answer(r) or "" for r in replies]
     # ft runs are named after the adapter folder (adapters/r16 -> ft_r16) so they don't overwrite each other
     name = f"ft_{Path(args.adapter).name}" if args.mode == "ft" else f"{args.mode}_shot"
-    save_preds(name, test, preds)
+    # Val predictions go to results/val_preds/ so they never mix with the test results.
+    save_preds(name, test, preds, folder="val_preds" if args.split == "val" else "preds")
     test_scores = score(test["account"], preds)
-    print(f"Test accuracy={test_scores['accuracy']:.4f}, macro-F1={test_scores['macro_f1']:.4f}")
+    print(f"{args.split.capitalize()} accuracy={test_scores['accuracy']:.4f}, macro-F1={test_scores['macro_f1']:.4f}")
     invalid_rate = sum(p == "" for p in preds) / len(preds)
     print(f"Invalid rate={invalid_rate:.4f}")
     invalid_replies = [(r, p) for r, p in zip(replies, preds) if p == ""][:5]

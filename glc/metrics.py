@@ -20,10 +20,10 @@ def score(y_true, y_pred):
     }
 
 
-def save_preds(approach, df, preds):
-    """Write results/preds/<approach>.csv with description, account, pred."""
+def save_preds(approach, df, preds, folder="preds"):
+    """Write results/<folder>/<approach>.csv with description, account, pred."""
 
-    folder = Path("results") / "preds"
+    folder = Path("results") / folder
     folder.mkdir(parents=True, exist_ok=True)
     out_df = pd.DataFrame({
         "description": df["description"],
