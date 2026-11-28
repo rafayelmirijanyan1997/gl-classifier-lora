@@ -317,8 +317,41 @@ def generate_rows(n_rows=8000, seed=42):
 
     return pd.DataFrame(rows)
 
+
+
+from pathlib import Path
+
+
+def split_by_merchant(df, seed=42):
+    """Assign every merchant to exactly one of train / val / test."""
+    rng = random.Random(seed)
+    assigned = {}                      # merchant -> "train" / "val" / "test"
+    for account in ACCOUNT_NAMES:
+        merchants = sorted(df.loc[df.account == account, "merchant"].unique())
+        rng.shuffle(merchants)
+        # TODO 1: which splits does this account already have?
+        #   (look up assigned.get(m) for each of its merchants)
+        account_splits = {assigned.get(m) for m in merchants}
+
+        # TODO 2: for "test" then "val": if the account has none yet,
+        #   take the next unassigned merchant and put it there
+        for split_name in ("test","val"):
+            if split_name not in account_splits:
+                for m in merchants:
+                    if assigned.get(m) is None:
+                        assigned[m] = split_name
+                        break
+        # TODO 3: any merchant still unassigned -> "train"
+        for m in merchants:
+            if assigned.get(m) is None:
+                assigned[m] = "train"
+    split = df["merchant"].map(assigned)
+    return {name: df[split == name].reset_index(drop=True)
+            for name in ("train", "val", "test")}
+
 if __name__ == "__main__":
     df = generate_rows()
-    print(len(df), "rows")
-    print(df.sample(15, random_state=1).to_string())
-    print(df["account"].value_counts())
+    splits = split_by_merchant(df)
+    for name, part in splits.items():
+        part.to_csv(Path("data") / f"{name}.csv", index=False)
+        print(f"{name:5s} {len(part):5d} rows  {part.merchant.nunique():3d} merchants")
