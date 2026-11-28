@@ -6,6 +6,7 @@
 """
 
 import argparse
+from pathlib import Path
 
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -19,7 +20,7 @@ MODEL = "unsloth/Llama-3.2-1B-Instruct"   # same weights as Meta's, no access re
 def generate(conversations, batch_size=32, adapter=None):
     tok = AutoTokenizer.from_pretrained(MODEL, padding_side="left")
     tok.pad_token = tok.pad_token or tok.eos_token
-    model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.float16, device_map="cuda")
+    model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.float16, device_map="cuda")
     if adapter:
         from peft import PeftModel
         model = PeftModel.from_pretrained(model, adapter)
@@ -51,7 +52,9 @@ def main():
     
 
     preds = [parse_answer(r) or "" for r in replies]
-    save_preds(f"{args.mode}_shot", test, preds)
+    # ft runs are named after the adapter folder (adapters/r16 -> ft_r16) so they don't overwrite each other
+    name = f"ft_{Path(args.adapter).name}" if args.mode == "ft" else f"{args.mode}_shot"
+    save_preds(name, test, preds)
     test_scores = score(test["account"], preds)
     print(f"Test accuracy={test_scores['accuracy']:.4f}, macro-F1={test_scores['macro_f1']:.4f}")
     invalid_rate = sum(p == "" for p in preds) / len(preds)

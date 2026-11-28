@@ -8,3 +8,4 @@ outputs/
 adapters/
 *.safetensors
 .ipynb_checkpoints/
+*.zip
