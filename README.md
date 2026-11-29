@@ -25,6 +25,8 @@ Fine-tuning took 13 minutes on a free Colab T4 and raised macro-F1 from 0.16 (5-
 
 The test set only has merchants the models never saw in training. Latency is a single request; throughput is the best of concurrency 1, 8 and 32. Cost assumes $0.35/hour for a T4 and $0.04/hour for one CPU core. r16 wasn't load-tested, but merged it's the same size as r32, so speed and cost would be the same.
 
+The trained adapter is on Hugging Face: [rafayelmirijanyan/gl-classifier-lora-r32](https://huggingface.co/rafayelmirijanyan/gl-classifier-lora-r32)
+
 ## How it works
 
 **Data.** Bank data is private, so I wrote a generator (`data/generate.py`): 20 accounts, about 8 merchants each, and a couple of real-looking spellings per merchant (`SOUTHWES 5268841`, `MSFT *AZURE`). Each spelling goes through bank-style templates (`POS ...`, `ACH DEBIT ...`, `REMOTE DEPOSIT ...`), and some get truncated or turned into refunds. 8,000 rows in total.
