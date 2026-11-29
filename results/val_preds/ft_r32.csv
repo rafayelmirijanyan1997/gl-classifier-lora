@@ -1,0 +1,955 @@
+description,account,pred
+PURCHASE AUTHORIZED ON 11/17 SOCALGAS PAYMENT CARD 9325,Utilities,Utilities
+SOUTHERN CALIF GAS,Utilities,Vehicle Expenses
+ACH DEBIT SOUTHERN CALIF GA,Utilities,Utilities
+POS SYSCO CORP NEW YORK NY,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 09/18 LIBERTY PREMIUM CARD 7719,Insurance,Insurance
+ACH DEBIT SOUTHERN CALIF GAS,Utilities,Utilities
+DEBIT CARD PURCHASE LIBERTY PRE NY,Insurance,Utilities
+WB MASON,Office Supplies,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 06/18 LIBERTY PREMIUM CARD 8675,Insurance,Insurance
+DEBIT CARD PURCHASE ERNST AND YOUNG IL,Professional Fees,Professional Fees
+POS GUSTO PAYROLL DENVER CO,Salaries and Wages,Salaries and Wages
+PURCHASE AUTHORIZED ON 01/23 LOWES.COM CARD 5377,Repairs and Maintenance,Repairs and Maintenance
+RECURRING PAYMENT GOOGLE AD,Marketing and Advertising,Marketing and Advertising
+DEBIT CARD PURCHASE CITI BANK FEE WA,Bank Fees,Bank Fees
+RECURRING PAYMENT LOWES.COM,Repairs and Maintenance,Rent
+REFUND GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+RECURRING PAYMENT GREYSTAR MANAGEMENT,Rent,Rent
+CHIPOTLE MEX,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+ACH DEBIT EY LLP,Professional Fees,Professional Fees
+POS CHIPOTLE MEXICAN GRILL DENVER TX,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE GREYSTAR MGMT CO,Rent,Rent
+ASANA.COM,Software Subscriptions,Software Subscriptions
+ACH DEBIT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+PURCHASE AUTHORIZED ON 12/23 ASANA.COM CARD 7935,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 03/13 GUSTO NET PAY CARD 2218,Salaries and Wages,Salaries and Wages
+PURCHASE AUTHORIZED ON 12/23 GUSTO PAYROLL CARD 9035,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE CITI BANK FEE TX,Bank Fees,Bank Fees
+GREYSTAR M,Rent,Service Revenue
+recurring payment united 0162345,Travel Expenses,Utilities
+DEBIT CARD PURCHASE LIBERTY MUTUAL INS WA,Insurance,Insurance
+RECURRING PAYMENT UDEMY INC,Training and Education,Training and Education
+POS GOOGLE *C LOS ANGELES MA,Cloud Hosting,Utilities
+DEBIT CARD PURCHASE UNITED A WA,Travel Expenses,Utilities
+CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+REFUND ACH DEBIT GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+RECURRING PAYMENT SOCALGAS PAYMENT,Utilities,Utilities
+ACH DEBIT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+REFUND GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+POS LIBERTY MUTUAL INS BOSTON IL,Insurance,Insurance
+RECURRING PAYMENT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+ACH DEBIT ERNST AND YOUNG,Professional Fees,Professional Fees
+RECURRING PAYMENT SOCALGAS,Utilities,Utilities
+ACH DEBIT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+UDEMY.COM,Training and Education,Training and Education
+PURCHASE AUTHORIZED ON 02/05 SHELL GAS STATION CARD 4056,Vehicle Expenses,Vehicle Expenses
+RECURRING PAYMENT GUSTO TAX PA,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE GUSTO TAX DEBIT WA,Payroll Taxes,Payroll Taxes
+POS LIBERTY PREMIUM LOS ANGELES MA,Insurance,Insurance
+DEBIT CARD PURCHASE SYSCO FOODS WA,Cost of Goods Sold,Meals and Entertainment
+DEBIT CARD PURCHASE GUSTO TAX CO,Payroll Taxes,Payroll Taxes
+PURCHASE AUTHORIZED ON 07/12 GOOGLE*ADWORDS CARD 4420,Marketing and Advertising,Marketing and Advertising
+ACH DEBIT UDEMY INC,Training and Education,Training and Education
+RECURRING PAYMENT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE GOOGLE FIB CA,Telephone and Internet,Cloud Hosting
+ACH CREDIT ZOHO PAY,Service Revenue,Service Revenue
+ACH CREDIT ZOHO PAYOUT,Service Revenue,Service Revenue
+SHOPIFY TRANSFER,Product Revenue,Product Revenue
+LOWES.COM,Repairs and Maintenance,Rent
+RECURRING PAYMENT GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+ACH DEBIT LIBERTY PREMIUM,Insurance,Insurance
+SHELL OIL,Vehicle Expenses,Vehicle Expenses
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+PURCHASE AUTHORIZED ON 05/03 WB MASON CARD 3432,Office Supplies,Rent
+POS SOUTHERN CALIF GAS BOSTON IL,Utilities,Vehicle Expenses
+PURCHASE AUTHORIZED ON 02/04 EY LLP CARD 8005,Professional Fees,Professional Fees
+REMOTE DEPOSIT SHOPIFY TR,Product Revenue,Product Revenue
+GREYSTAR MANAGEMENT,Rent,Service Revenue
+POS GUSTO PAYROLL DENVER NY,Salaries and Wages,Salaries and Wages
+POS CITI BANK FEE SEATTLE MA,Bank Fees,Bank Fees
+PURCHASE AUTHORIZED ON 07/27 SHELL GAS STATION CARD 9562,Vehicle Expenses,Vehicle Expenses
+ACH CREDIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT IL,Payroll Taxes,Payroll Taxes
+PURCHASE AUTHORIZED ON 07/13 LOWES HOME IMPROVEMENT CARD 1963,Repairs and Maintenance,Repairs and Maintenance
+RECURRING PAYMENT CHIPOTLE ONLINE,Meals and Entertainment,Vehicle Expenses
+POS ERNST AND YOUNG SEATTLE NY,Professional Fees,Professional Fees
+RECURRING PAYMENT EY LLP,Professional Fees,Professional Fees
+POS EY LLP BOSTON NY,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE SYSCO FOODS MA,Cost of Goods Sold,Meals and Entertainment
+POS UNITED 0162345 CHICAGO WA,Travel Expenses,Utilities
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT IL,Payroll Taxes,Payroll Taxes
+PURCHASE AUTHORIZED ON 12/10 SYSCO FOODS CARD 8869,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT UDEMY INC,Training and Education,Training and Education
+DEBIT CARD PURCHASE UDEMY INC CO,Training and Education,Training and Education
+ACH DEBIT GREYSTAR MANAGEMENT,Rent,Rent
+UNITED AIRL,Travel Expenses,Travel Expenses
+PURCHASE AUTHORIZED ON 10/27 GUSTO PAYROLL CARD 7185,Salaries and Wages,Salaries and Wages
+GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE GOOGLE ADS CO,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT ASANA INC,Software Subscriptions,Software Subscriptions
+debit card purchase wb mason ma,Office Supplies,Rent
+PURCHASE AUTHORIZED ON 06/16 SYSCO CORP CARD 2308,Cost of Goods Sold,Cost of Goods Sold
+GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+POS GUSTO TAX DEBI DENVER CO,Payroll Taxes,Payroll Taxes
+POS SYSCO FOODS BOSTON NY,Cost of Goods Sold,Meals and Entertainment
+ACH DEBIT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 03/27 LIBERTY MUTUAL INS CARD 0165,Insurance,Insurance
+RECURRING PAYMENT UDEMY.COM,Training and Education,Training and Education
+ACH DEBIT SOCALGAS,Utilities,Utilities
+DEPOSIT SHOPIFY TRANSF,Product Revenue,Product Revenue
+POS LIBERTY MUTUAL INS BOSTON WA,Insurance,Insurance
+ACH DEBIT GOOGLE*ADWORD,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT SHELL GAS ,Vehicle Expenses,Vehicle Expenses
+ACH DEBIT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+ACH DEBIT LOWES.CO,Repairs and Maintenance,Rent
+ZOHO CORP,Service Revenue,Software Subscriptions
+ACH DEBIT SOCALGAS PAYMENT,Utilities,Utilities
+ACH DEBIT UNITED 01623,Travel Expenses,Utilities
+RECURRING PAYMENT LOWES.COM,Repairs and Maintenance,Rent
+DEBIT CARD PURCHASE LOWES HOME IMPROVEMENT IL,Repairs and Maintenance,Repairs and Maintenance
+DEBIT CARD PURCHASE GREYSTAR MANAGEMENT MA,Rent,Rent
+RECURRING PAYMENT LIBERTY PREMIUM,Insurance,Insurance
+PURCHASE AUTHORIZED ON 12/13 LOWES.COM CARD 2779,Repairs and Maintenance,Repairs and Maintenance
+DEBIT CARD PURCHASE EY LLP NY,Professional Fees,Professional Fees
+ACH DEBIT CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+ACH DEBIT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+ach debit asana inc,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 08/15 CITIBANK SERVICE CHARGE CARD 3522,Bank Fees,Bank Fees
+POS SOUTHERN CALIF GAS NEW YORK CA,Utilities,Vehicle Expenses
+DEBIT CARD PURCHASE UNITED 0162345 NY,Travel Expenses,Utilities
+ACH DEBIT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE UNITED 01623 NY,Travel Expenses,Utilities
+PURCHASE AUTHORIZED ON 11/10 UNITED 0162345 CARD 0842,Travel Expenses,Utilities
+DEBIT CARD PURCHASE UNITED AIRLINES CO,Travel Expenses,Travel Expenses
+PURCHASE AUTHORIZED ON 07/02 CHIPOTLE MEXICAN GRILL CARD 9178,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE GOOGLE FIBER CA,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 10/12 GUSTO TAX PAYMENT CARD 4429,Payroll Taxes,Payroll Taxes
+POS CHIPOTLE MEXICAN GRILL CHICAGO CA,Meals and Entertainment,Meals and Entertainment
+ACH DEBIT SOUTHERN CALIF GAS,Utilities,Utilities
+DEBIT CARD PURCHASE GOOGLE*ADWORDS CO,Marketing and Advertising,Marketing and Advertising
+POS GUSTO PAYROLL NEW YORK CO,Salaries and Wages,Salaries and Wages
+GOOGLE FI,Telephone and Internet,Software Subscriptions
+POS GUSTO NET PAY SEATTLE WA,Salaries and Wages,Payroll Taxes
+DEBIT CARD PURCHASE WB MASON NY,Office Supplies,Rent
+PURCHASE AUTHORIZED ON 03/18 UDEMY IN CARD 9311,Training and Education,Training and Education
+POS SOCALGAS PAYMENT CHICAGO NY,Utilities,Utilities
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 04/08 SYSCO FOODS CARD 0800,Cost of Goods Sold,Meals and Entertainment
+ERNST AND YOUNG,Professional Fees,Service Revenue
+DEBIT CARD PURCHASE UDEMY INC MA,Training and Education,Training and Education
+DEBIT CARD PURCHASE ASANA INC NY,Software Subscriptions,Software Subscriptions
+RECURRING PAYMENT SHELL OIL,Vehicle Expenses,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 05/16 LOWES.COM CARD 2239,Repairs and Maintenance,Repairs and Maintenance
+RECURRING PAYMENT LOWES.COM,Repairs and Maintenance,Rent
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+POS SOCALGAS PAYMENT DENVER WA,Utilities,Utilities
+DEBIT CARD PURCHASE CITIBANK SERVICE CHARGE IL,Bank Fees,Bank Fees
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+POS SOCALGAS PAYMENT NEW YORK TX,Utilities,Utilities
+PURCHASE AUTHORIZED ON 04/07 GOOGLE ADS CARD 3353,Marketing and Advertising,Marketing and Advertising
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+POS GUSTO TAX DEBIT LOS ANGELES TX,Payroll Taxes,Payroll Taxes
+POS WB MASON CHICAGO NY,Office Supplies,Rent
+REMOTE DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+RECURRING PAYMENT CITI BANK FEE,Bank Fees,Bank Fees
+POS GOOGLE *CLOUD AUSTIN MA,Cloud Hosting,Cloud Hosting
+ACH DEBIT GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+UNITED AIRLINES,Travel Expenses,Travel Expenses
+RECURRING PAYMENT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+ach credit zoho payout,Service Revenue,Service Revenue
+POS UDEMY INC LOS ANGELES NY,Training and Education,Training and Education
+REMOTE DEPOSIT ZOHO PAY,Service Revenue,Service Revenue
+ACH DEBIT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+REFUND RECURRING PAYMENT ERNST AND YOUNG,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 04/26 GUSTO NET PAY CARD 6258,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE SOUTHERN CALIF GAS CO,Utilities,Vehicle Expenses
+POS EY LLP AUSTIN CO,Professional Fees,Professional Fees
+SYSCO FOODS,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 03/02 EY LLP CARD 7020,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE GREYSTAR MANAGEMENT MA,Rent,Rent
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT SYSCO CORP,Cost of Goods Sold,Salaries and Wages
+PURCHASE AUTHORIZED ON 03/15 UNITED 0162345 CARD 5233,Travel Expenses,Utilities
+ACH DEBIT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+ACH CREDIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE GOOGLE CLOUD PLATFORM NY,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE ASANA INC TX,Software Subscriptions,Software Subscriptions
+REFUND POS GOOGLE *CLOUD BOSTON MA,Cloud Hosting,Cloud Hosting
+POS SHELL OIL BOSTON NY,Vehicle Expenses,Vehicle Expenses
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+ACH CREDIT ZOHO PAYOUT,Service Revenue,Service Revenue
+SHOPIFY PAYOUT,Product Revenue,Product Revenue
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+POS GUSTO TAX PAYMENT AUSTIN MA,Payroll Taxes,Payroll Taxes
+ERNST AND YOUNG,Professional Fees,Service Revenue
+POS CITI BANK FEE NEW YORK NY,Bank Fees,Bank Fees
+RECURRING PAYMENT CITI BANK FEE,Bank Fees,Bank Fees
+ACH DEBIT CITI BANK FEE,Bank Fees,Bank Fees
+pos greystar mgmt austin ny,Rent,Rent
+RECURRING PAYMENT GOOGLE *CLO,Cloud Hosting,Cloud Hosting
+GOOGLE A,Marketing and Advertising,Software Subscriptions
+PURCHASE AUTHORIZED ON 09/23 LOWES HOME IMPROVEMENT CARD 5076,Repairs and Maintenance,Repairs and Maintenance
+SHOPIFY PAYOUT,Product Revenue,Product Revenue
+POS LOWES.COM AUSTIN WA,Repairs and Maintenance,Repairs and Maintenance
+DEBIT CARD PURCHASE GREYSTAR MANAGEMENT NY,Rent,Rent
+GOOGLE F,Telephone and Internet,Cloud Hosting
+ACH DEBIT CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+DEPOSIT ZOHO CORP,Service Revenue,Service Revenue
+ACH DEBIT EY LLP,Professional Fees,Professional Fees
+ACH DEBIT GOOGLE CLOUD PL,Cloud Hosting,Cloud Hosting
+ACH DEBIT ASANA.COM,Software Subscriptions,Software Subscriptions
+POS CHIPOTLE MEXICAN GRILL SEATTLE CO,Meals and Entertainment,Meals and Entertainment
+POS GOOGLE*ADWORDS AUSTIN MA,Marketing and Advertising,Marketing and Advertising
+LIBERTY MUTUAL INS,Insurance,Insurance
+GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+recurring payment google *fiber,Telephone and Internet,Telephone and Internet
+ACH DEBIT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE LIBERTY MUTUAL INS IL,Insurance,Insurance
+RECURRING PAYMENT W B MASON CO,Office Supplies,Utilities
+PURCHASE AUTHORIZED ON 08/02 CITI BANK FEE CARD 1235,Bank Fees,Bank Fees
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+SHOPIFY PAYOUT,Product Revenue,Product Revenue
+POS LIBERTY PREMIUM BOSTON WA,Insurance,Insurance
+POS SYSCO CORP CHICAGO MA,Cost of Goods Sold,Cost of Goods Sold
+LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+RECURRING PAYMENT SHELL OIL,Vehicle Expenses,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 02/15 SOCALGAS PAYMENT CARD 2415,Utilities,Utilities
+POS SOCALGAS PAYMENT NEW YORK TX,Utilities,Utilities
+DEBIT CARD PURCHASE LOWES HOME IMPROVEMENT CA,Repairs and Maintenance,Repairs and Maintenance
+RECURRING PAYMENT W B MASON CO,Office Supplies,Utilities
+PURCHASE AUTHORIZED ON 07/20 WB MASON CARD 7648,Office Supplies,Repairs and Maintenance
+ACH DEBIT UNITED AIRLINES,Travel Expenses,Travel Expenses
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE GUSTO NET IL,Salaries and Wages,Payroll Taxes
+LIBERTY PREMIUM,Insurance,Insurance
+DEBIT CARD PURCHASE UNITED 0162345 WA,Travel Expenses,Utilities
+RECURRING PAYMENT SHELL OIL,Vehicle Expenses,Cost of Goods Sold
+REFUND RECURRING PAYMENT UNITED AIRLINES,Travel Expenses,Travel Expenses
+PURCHASE AUTHORIZED ON 09/24 CITIBANK SERVICE CHARGE CARD 3586,Bank Fees,Bank Fees
+RECURRING PAYMENT CHIPOTLE ONLINE,Meals and Entertainment,Vehicle Expenses
+SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+DEBIT CARD PURCHASE SOUTHERN CALIF GAS IL,Utilities,Vehicle Expenses
+ACH DEBIT GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+SYSCO FOODS,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 09/25 WB MASON CARD 5835,Office Supplies,Rent
+RECURRING PAYMENT ERNST AND YOUNG,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 12/03 UNITED 0162345 CARD 1861,Travel Expenses,Utilities
+DEBIT CARD PURCHASE GUSTO TAX DEBIT CA,Payroll Taxes,Payroll Taxes
+POS SYSCO FOODS AUSTIN WA,Cost of Goods Sold,Meals and Entertainment
+PURCHASE AUTHORIZED ON 11/17 CITI BANK FEE CARD 8933,Bank Fees,Bank Fees
+RECURRING PAYMENT GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+asana.com,Software Subscriptions,Software Subscriptions
+CHIPOTLE MEXICAN ,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE LIBERTY MUTUAL INS IL,Insurance,Insurance
+POS SYSCO FOODS NEW YORK WA,Cost of Goods Sold,Meals and Entertainment
+asana inc,Software Subscriptions,Software Subscriptions
+RECURRING PAYMENT LIBERTY PREMIUM,Insurance,Insurance
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+ACH CREDIT SHOPIFY PA,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 04/09 GUSTO NET PAY CARD 9655,Salaries and Wages,Salaries and Wages
+GREYSTAR MANAGEMENT,Rent,Service Revenue
+ACH DEBIT GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE GOOGLE *FIBER WA,Telephone and Internet,Telephone and Internet
+POS UDEMY.COM DENVER CA,Training and Education,Training and Education
+DEPOSIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+ACH DEBIT LIBERTY MUTUAL INS,Insurance,Insurance
+ASANA INC,Software Subscriptions,Software Subscriptions
+DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+PURCHASE AUTHORIZED ON 07/10 LIBERTY MUTUAL INS CARD 0783,Insurance,Insurance
+PURCHASE AUTHORIZED ON 06/02 SYSCO FOODS CARD 3118,Cost of Goods Sold,Meals and Entertainment
+debit card purchase ernst and youn wa,Professional Fees,Rent
+POS GOOGLE *CLOUD LOS ANGELES CA,Cloud Hosting,Cloud Hosting
+PURCHASE AUTHORIZED ON 03/19 SHELL OIL CARD 6280,Vehicle Expenses,Vehicle Expenses
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT UDEMY.COM,Training and Education,Training and Education
+PURCHASE AUTHORIZED ON 08/17 UDEMY.COM CARD 3756,Training and Education,Training and Education
+DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE SHELL OIL CA,Vehicle Expenses,Vehicle Expenses
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+ACH DEBIT UDEMY.CO,Training and Education,Training and Education
+RECURRING PAYMENT LIBERTY MUTUAL INS,Insurance,Insurance
+DEBIT CARD PURCHASE WB MASON CA,Office Supplies,Rent
+RECURRING PAYMENT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE GOOGLE *CLOUD CA,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE LIBERTY PREMIUM MA,Insurance,Insurance
+PURCHASE AUTHORIZED ON 02/04 WB MASON CARD 6788,Office Supplies,Rent
+SOCALGAS PAYMENT,Utilities,Utilities
+ACH DEBIT ASANA INC,Software Subscriptions,Software Subscriptions
+RECURRING PAYMENT SHELL OIL,Vehicle Expenses,Cost of Goods Sold
+ZOHO PAYOUT,Service Revenue,Product Revenue
+DEBIT CARD PURCHASE UNITED 0162345 CO,Travel Expenses,Utilities
+POS LIBERTY PREMIUM AUSTIN CA,Insurance,Insurance
+udemy inc,Training and Education,Training and Education
+purchase authorized on 03/21 w b mason co card 3403,Office Supplies,Rent
+DEBIT CARD PURCHASE W B MASON CO WA,Office Supplies,Rent
+ACH DEBIT SYSCO CORP,Cost of Goods Sold,Cost of Goods Sold
+RECURRING PAYMENT SYSCO COR,Cost of Goods Sold,Salaries and Wages
+DEBIT CARD PURCHASE EY LLP TX,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 02/02 EY LLP CARD 2658,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 01/08 GUSTO TAX DEBIT CARD 5076,Payroll Taxes,Payroll Taxes
+POS GOOGLE FIBER AUSTIN NY,Telephone and Internet,Telephone and Internet
+POS GUSTO TAX DEBIT AUSTIN CO,Payroll Taxes,Payroll Taxes
+UNITED 0162345,Travel Expenses,Utilities
+POS ERNST AND YOUNG DENVER MA,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE GUSTO NET PAY WA,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE CHIPOTLE MEXICAN GRILL WA,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT EY LLP,Professional Fees,Professional Fees
+REMOTE DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+ACH DEBIT GUSTO TAX DEBI,Payroll Taxes,Payroll Taxes
+SOUTHERN CALIF GAS,Utilities,Vehicle Expenses
+POS GUSTO TAX DEBIT SEATTLE WA,Payroll Taxes,Payroll Taxes
+ZOHO CORP,Service Revenue,Software Subscriptions
+POS CHIPOTLE MEX DENVER NY,Meals and Entertainment,Meals and Entertainment
+SHOPIFY TRANSFER,Product Revenue,Product Revenue
+ACH DEBIT UDEMY INC,Training and Education,Training and Education
+POS UNITED 0162345 NEW YORK CA,Travel Expenses,Utilities
+RECURRING PAYMENT ASANA INC,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE SOUTHERN CALIF GAS NY,Utilities,Vehicle Expenses
+recurring payment socalgas pa,Utilities,Utilities
+ACH DEBIT GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+PURCHASE AUTHORIZED ON 10/08 W B MASON C CARD 9557,Office Supplies,Rent
+ACH DEBIT ASANA INC,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 11/14 UNITED 0162345 CARD 2972,Travel Expenses,Rent
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 04/27 GUSTO NET PAY CARD 2448,Salaries and Wages,Salaries and Wages
+SHOPIFY PAYOUT,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 12/14 GUSTO NET PAY CARD 7677,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE CHIPOTLE ONL TX,Meals and Entertainment,Meals and Entertainment
+GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+UNITED 0162345,Travel Expenses,Utilities
+SHOPIFY TRANSFER,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 07/20 CHIPOTLE ONLINE CARD 4298,Meals and Entertainment,Meals and Entertainment
+PURCHASE AUTHORIZED ON 03/10 SHELL OIL CARD 9489,Vehicle Expenses,Vehicle Expenses
+POS UDEMY INC AUSTIN MA,Training and Education,Training and Education
+ACH DEBIT UNITED AIRLINES,Travel Expenses,Travel Expenses
+POS GOOGLE ADS NEW YORK NY,Marketing and Advertising,Marketing and Advertising
+recurring payment wb mason,Office Supplies,Rent
+RECURRING PAYMENT GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+POS CITI BANK FEE LOS ANGELES IL,Bank Fees,Bank Fees
+ACH DEBIT SHELL OIL,Vehicle Expenses,Vehicle Expenses
+PURCHASE AUTHORIZED ON 03/20 SYSCO CORP CARD 8393,Cost of Goods Sold,Cost of Goods Sold
+REFUND ACH DEBIT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 01/14 GOOGLE FIBER CARD 4272,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 01/07 UDEMY INC CARD 3405,Training and Education,Training and Education
+RECURRING PAYMENT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+recurring payment gusto payroll,Salaries and Wages,Salaries and Wages
+ACH DEBIT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT EY LLP,Professional Fees,Professional Fees
+RECURRING PAYMENT LIBERTY MUTUAL INS,Insurance,Insurance
+PURCHASE AUTHORIZED ON 11/11 LOWES.COM CARD 9211,Repairs and Maintenance,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 05/25 EY LLP CARD 9977,Professional Fees,Professional Fees
+ACH DEBIT UDEMY.COM,Training and Education,Training and Education
+RECURRING PAYMENT UDEMY INC,Training and Education,Training and Education
+REMOTE DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 04/20 LIBERTY MUTUAL INS CARD 7885,Insurance,Insurance
+RECURRING PAYMENT CHIPOTLE ONLINE,Meals and Entertainment,Vehicle Expenses
+GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+ACH DEBIT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+POS SHELL GAS STATION SEATTLE CO,Vehicle Expenses,Vehicle Expenses
+POS SOUTHERN  DENVER IL,Utilities,Utilities
+DEBIT CARD PURCHASE GREYSTAR MANAGEMENT TX,Rent,Rent
+ACH DEBIT LIBERTY PREMIUM,Insurance,Insurance
+purchase authorized on 06/21 udemy.com card 0857,Training and Education,Training and Education
+ACH DEBIT UDEMY.COM,Training and Education,Training and Education
+DEBIT CARD PURCHASE ERNST AND CO,Professional Fees,Professional Fees
+recurring payment asana in,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 08/14 GUSTO TAX DEBIT CARD 0138,Payroll Taxes,Payroll Taxes
+ACH DEBIT LIBERTY PREMIUM,Insurance,Insurance
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+ACH DEBIT SHELL OIL,Vehicle Expenses,Vehicle Expenses
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+REMOTE DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+RECURRING PAYMENT ASANA.COM,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE GOOGLE ADS IL,Marketing and Advertising,Marketing and Advertising
+DEBIT CARD PURCHASE UNITED AIRLINES IL,Travel Expenses,Travel Expenses
+SHOPIFY TRANSFER,Product Revenue,Product Revenue
+RECURRING PAYMENT LIBERTY PREMIUM,Insurance,Insurance
+REMOTE DEPOSIT ZOHO PAY,Service Revenue,Service Revenue
+REMOTE DEPOSIT ZOHO CORP,Service Revenue,Service Revenue
+ACH DEBIT CITIBANK,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE GUSTO PAYROLL MA,Salaries and Wages,Salaries and Wages
+debit card purchase ey llp ny,Professional Fees,Professional Fees
+LOWES.COM,Repairs and Maintenance,Rent
+GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+DEBIT CARD PURCHASE ASANA.COM NY,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 11/01 SHELL GAS STATION CARD 4977,Vehicle Expenses,Vehicle Expenses
+REFUND DEBIT CARD PURCHASE GOOGLE *FIBER CO,Telephone and Internet,Telephone and Internet
+CITI BANK FEE,Bank Fees,Bank Fees
+POS LIBERTY PREM NEW YORK TX,Insurance,Insurance
+POS SYSCO FOODS SEATTLE WA,Cost of Goods Sold,Meals and Entertainment
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+ACH DEBIT CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+ACH DEBIT SOUTHERN CALIF GAS,Utilities,Utilities
+PURCHASE AUTHORIZED ON 08/18 LIBERTY MUT CARD 7354,Insurance,Insurance
+POS ERNST AND YO DENVER TX,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE GUSTO TAX DEBIT NY,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT W B MASON CO,Office Supplies,Utilities
+POS GREYSTAR MGMT AUSTIN NY,Rent,Rent
+ACH DEBIT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+RECURRING PAYMENT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 08/19 ASANA.COM CARD 1209,Software Subscriptions,Software Subscriptions
+SYSCO CORP,Cost of Goods Sold,Service Revenue
+EY LLP,Professional Fees,Professional Fees
+RECURRING PAYMENT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+DEBIT CARD PURCHASE GREYSTAR MGMT NY,Rent,Rent
+GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT CITI BAN,Bank Fees,Bank Fees
+ACH DEBIT UDEMY INC,Training and Education,Training and Education
+ACH DEBIT GUSTO TAX,Payroll Taxes,Payroll Taxes
+shell oil,Vehicle Expenses,Vehicle Expenses
+ach debit google *cloud,Cloud Hosting,Cloud Hosting
+PURCHASE AUTHORIZED ON 08/03 UNITED AIRLINES CARD 1627,Travel Expenses,Travel Expenses
+DEBIT CARD PURCHASE GUSTO TAX DEBIT CO,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+ACH DEBIT CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+ACH DEBIT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+REMOTE DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+ACH DEBIT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+PURCHASE AUTHORIZED ON 03/10 SYSCO FOODS CARD 7115,Cost of Goods Sold,Meals and Entertainment
+DEBIT CARD PURCHASE GOOGLE*ADWORDS TX,Marketing and Advertising,Marketing and Advertising
+POS EY LLP LOS ANGELES MA,Professional Fees,Professional Fees
+POS GOOGLE*ADWORDS LOS ANGELES MA,Marketing and Advertising,Marketing and Advertising
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+ACH DEBIT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+RECURRING PAYMENT GOOGLE *FI,Telephone and Internet,Cloud Hosting
+POS UDEMY.COM AUSTIN NY,Training and Education,Training and Education
+ACH DEBIT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+RECURRING PAYMENT SHELL OIL,Vehicle Expenses,Cost of Goods Sold
+RECURRING PAYMENT ASANA.COM,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE UNITED AIRLINES CO,Travel Expenses,Travel Expenses
+PURCHASE AUTHORIZED ON 11/21 GUSTO TAX PAYMENT CARD 2517,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+ACH DEBIT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE CHIPOTLE MEXICAN GRILL NY,Meals and Entertainment,Meals and Entertainment
+POS LIBERTY MUTUAL INS DENVER IL,Insurance,Insurance
+UDEMY.COM,Training and Education,Training and Education
+ACH DEBIT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE UNITED 0162345 MA,Travel Expenses,Utilities
+PURCHASE AUTHORIZED ON 02/16 UDEMY INC CARD 7334,Training and Education,Training and Education
+ACH DEBIT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT LIBERTY MUTU,Insurance,Insurance
+DEPOSIT ZOHO CORP,Service Revenue,Service Revenue
+RECURRING PAYMENT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+RECURRING PAYMENT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE CITIBANK SERVICE CHARGE IL,Bank Fees,Bank Fees
+RECURRING PAYMENT W B MASON CO,Office Supplies,Utilities
+CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+REMOTE DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+SHOPIFY TRANSFER,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE SYSCO FOODS MA,Cost of Goods Sold,Meals and Entertainment
+DEBIT CARD PURCHASE GOOGLE *CLOUD CO,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT CITI BANK FEE,Bank Fees,Bank Fees
+ACH DEBIT WB MASON,Office Supplies,Rent
+ACH DEBIT CITI BANK ,Bank Fees,Bank Fees
+GREYSTAR MANAGEMENT,Rent,Service Revenue
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT MA,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE ASANA.COM NY,Software Subscriptions,Software Subscriptions
+LIBERTY MUTUAL INS,Insurance,Insurance
+W B MASON CO,Office Supplies,Rent
+DEBIT CARD PURCHASE UDEMY.COM MA,Training and Education,Training and Education
+ACH DEBIT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+POS ERNST AND YOU CHICAGO WA,Professional Fees,Professional Fees
+ZOHO CORP,Service Revenue,Software Subscriptions
+UDEMY.COM,Training and Education,Training and Education
+RECURRING PAYMENT SOCALGAS PAYMENT,Utilities,Utilities
+purchase authorized on 01/09 asana.com card 3260,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 08/10 CITIBANK SERVICE CHARGE CARD 9883,Bank Fees,Bank Fees
+ACH DEBIT CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+ach debit gusto tax deb,Payroll Taxes,Payroll Taxes
+PURCHASE AUTHORIZED ON 02/09 CITI BANK FEE CARD 2263,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE ERNST AND YOUNG WA,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE SYSCO CORP NY,Cost of Goods Sold,Cost of Goods Sold
+POS WB MASON SEATTLE CO,Office Supplies,Rent
+PURCHASE AUTHORIZED ON 02/20 SYSCO FO CARD 6839,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 01/28 GOOGLE*ADWORDS CARD 4432,Marketing and Advertising,Marketing and Advertising
+ach debit udemy.com,Training and Education,Training and Education
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 05/10 CHIPOTLE MEXICAN GRILL CARD 6843,Meals and Entertainment,Meals and Entertainment
+REMOTE DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+DEBIT CARD PURCHASE UDEMY INC CA,Training and Education,Training and Education
+RECURRING PAYMENT GREYSTAR MANAGEMENT,Rent,Rent
+ACH DEBIT LIBERTY PREMIUM,Insurance,Insurance
+PURCHASE AUTHORIZED ON 08/18 GREYSTAR MGMT CARD 4622,Rent,Rent
+UNITED 0162345,Travel Expenses,Utilities
+GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+RECURRING PAYMENT LIBERTY PREMIUM,Insurance,Insurance
+ACH DEBIT GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+PURCHASE AUTHORIZED ON 01/13 UNITED 0162345 CARD 3270,Travel Expenses,Rent
+ACH DEBIT GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT SYSCO CORP,Cost of Goods Sold,Salaries and Wages
+LIBERTY PREMIUM,Insurance,Insurance
+DEBIT CARD PURCHASE UNITED 01 IL,Travel Expenses,Utilities
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE GOOGLE CLOUD PLATFOR IL,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE SHELL OIL NY,Vehicle Expenses,Vehicle Expenses
+DEBIT CARD PURCHASE ASANA INC MA,Software Subscriptions,Software Subscriptions
+ACH DEBIT ASANA INC,Software Subscriptions,Software Subscriptions
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+ZOHO COR,Service Revenue,Software Subscriptions
+POS CITI BANK FEE CHICAGO NY,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE SOCALGAS PAYMENT MA,Utilities,Utilities
+PURCHASE AUTHORIZED ON 09/25 UNITED 0162345 CARD 7840,Travel Expenses,Utilities
+PURCHASE AUTHORIZED ON 10/26 GUSTO NET PAY CARD 5241,Salaries and Wages,Salaries and Wages
+RECURRING PAYMENT UNITED AIRLINES,Travel Expenses,Travel Expenses
+purchase authorized on 02/12 liberty premium card 3792,Insurance,Utilities
+POS UNITED 0162345 BOSTON CO,Travel Expenses,Utilities
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+UDEMY INC,Training and Education,Training and Education
+ACH DEBIT GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+refund debit card purchase google *cloud tx,Cloud Hosting,Cloud Hosting
+CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+PURCHASE AUTHORIZED ON 12/08 CITIBANK SERVICE CHARGE CARD 2754,Bank Fees,Bank Fees
+PURCHASE AUTHORIZED ON 02/15 GREYSTAR MANAGEMENT CARD 1056,Rent,Rent
+DEBIT CARD PURCHASE CITIBANK SERVICE CH TX,Bank Fees,Bank Fees
+ACH DEBIT ASANA.COM,Software Subscriptions,Software Subscriptions
+GOOGLE *FIBE,Telephone and Internet,Telephone and Internet
+UDEMY.COM,Training and Education,Training and Education
+ach debit socalgas payment,Utilities,Utilities
+RECURRING PAYMENT CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+PURCHASE AUTHORIZED ON 09/18 ASANA INC CARD 0746,Software Subscriptions,Software Subscriptions
+RECURRING PAYMENT GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+ACH DEBIT LOWES.COM,Repairs and Maintenance,Rent
+PURCHASE AUTHORIZED ON 10/22 GUSTO TAX PAYMENT CARD 6310,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE GOOGLE AD IL,Marketing and Advertising,Marketing and Advertising
+GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+PURCHASE AUTHORIZED ON 10/09 CITI BANK FEE CARD 3274,Bank Fees,Bank Fees
+ACH DEBIT UDEMY.COM,Training and Education,Training and Education
+ACH DEBIT SOCALGAS PAYMENT,Utilities,Utilities
+ERNST AND YOUNG,Professional Fees,Service Revenue
+PURCHASE AUTHORIZED ON 03/26 CITI BANK F CARD 8207,Bank Fees,Bank Fees
+PURCHASE AUTHORIZED ON 07/14 SHELL OIL CARD 1651,Vehicle Expenses,Vehicle Expenses
+ACH DEBIT LIBERTY MUTUAL INS,Insurance,Insurance
+REFUND RECURRING PAYMENT LIBERTY MUTUAL INS,Insurance,Insurance
+PURCHASE AUTHORIZED ON 03/27 ASANA.COM CARD 9703,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 02/09 CHIPOTLE MEXICAN GRILL CARD 3269,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+PURCHASE AUTHORIZED ON 05/21 GUSTO NET PAY CARD 8502,Salaries and Wages,Salaries and Wages
+REFUND DEBIT CARD PURCHASE CHIPOTLE ONLINE WA,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE LIBERTY MUTUAL INS WA,Insurance,Insurance
+CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE SHELL GAS STATION WA,Vehicle Expenses,Vehicle Expenses
+ACH DEBIT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE ERNST AND YOUNG WA,Professional Fees,Professional Fees
+RECURRING PAYMENT UNITED 0162345,Travel Expenses,Utilities
+ACH DEBIT GOOGLE*ADWORD,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+PURCHASE AUTHORIZED ON 09/28 LOWES HOME IMPROVE CARD 4252,Repairs and Maintenance,Repairs and Maintenance
+ACH DEBIT CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+PURCHASE AUTHORIZED ON 08/14 GOOGLE CLOUD PLATFORM CARD 9645,Cloud Hosting,Cloud Hosting
+REMOTE DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+DEPOSIT ZOHO CORP,Service Revenue,Service Revenue
+ASANA INC,Software Subscriptions,Software Subscriptions
+WB MASON,Office Supplies,Repairs and Maintenance
+REFUND ACH DEBIT SOCALGAS PAYMENT,Utilities,Utilities
+POS UNITED AIRLINES LOS ANGELES MA,Travel Expenses,Travel Expenses
+ACH DEBIT EY LLP,Professional Fees,Professional Fees
+SOCALGAS PAYMENT,Utilities,Utilities
+GREYSTAR MAN,Rent,Service Revenue
+CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT SYSCO CORP,Cost of Goods Sold,Salaries and Wages
+PURCHASE AUTHORIZED ON 07/18 GUSTO PAYROLL CARD 7261,Salaries and Wages,Salaries and Wages
+POS GUSTO TAX DEBIT NEW YORK NY,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT GREYSTAR,Rent,Rent
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+PURCHASE AUTHORIZED ON 06/14 W B MASON CO CARD 9314,Office Supplies,Rent
+purchase authorized on 03/13 chipotle mexican grill card 8544,Meals and Entertainment,Meals and Entertainment
+ACH DEBIT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+REFUND POS SYSCO FOODS DENVER TX,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+POS LOWES HOME IMPROVEMENT SEATTLE CA,Repairs and Maintenance,Repairs and Maintenance
+ACH DEBIT W B MASON CO,Office Supplies,Rent
+ZOHO PAYOUT,Service Revenue,Product Revenue
+remote deposit shopify payout,Product Revenue,Product Revenue
+REFUND PURCHASE AUTHORIZED ON 05/22 GREYSTAR MGMT CARD 9130,Rent,Rent
+REMOTE DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+REMOTE DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+RECURRING PAYMENT GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+SYSCO FOODS,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 05/22 GOOGLE CLOUD PLATFORM CARD 4589,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE EY LLP CO,Professional Fees,Professional Fees
+RECURRING PAYMENT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+ACH DEBIT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+POS SHELL OIL CHICAGO NY,Vehicle Expenses,Vehicle Expenses
+GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+PURCHASE AUTHORIZED ON 01/26 ASANA.COM CARD 5475,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE ASANA.COM TX,Software Subscriptions,Software Subscriptions
+UNITED AIRLINES,Travel Expenses,Travel Expenses
+POS LOWES HOME IMPROVEMENT SEATTLE CA,Repairs and Maintenance,Repairs and Maintenance
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT WA,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT LIBERTY MUTUAL INS,Insurance,Insurance
+PURCHASE AUTHORIZED ON 02/19 ASANA.CO CARD 0241,Software Subscriptions,Software Subscriptions
+ACH DEBIT GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+REFUND DEBIT CARD PURCHASE GREYSTAR MGMT CA,Rent,Rent
+RECURRING PAYMENT ERNST AND ,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE SYSCO FOODS MA,Cost of Goods Sold,Meals and Entertainment
+ACH DEBIT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+ERNST AND YOUNG,Professional Fees,Service Revenue
+ACH DEBIT ERNST AND YOUNG,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 10/17 EY LLP CARD 5901,Professional Fees,Professional Fees
+RECURRING PAYMENT GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+LOWES.COM,Repairs and Maintenance,Rent
+citi bank fee,Bank Fees,Bank Fees
+CITI BANK FEE,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE UNITED AIRLINES NY,Travel Expenses,Travel Expenses
+ACH DEBIT GREYSTAR MGMT,Rent,Rent
+DEBIT CARD PURCHASE GREYSTAR MANAGEMENT CO,Rent,Rent
+POS GOOGLE FIBER AUSTIN IL,Telephone and Internet,Telephone and Internet
+RECURRING PAYMENT SOCALGAS PAYMENT,Utilities,Utilities
+RECURRING PAYMENT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+ASANA.COM,Software Subscriptions,Software Subscriptions
+ACH DEBIT UDEMY.COM,Training and Education,Training and Education
+DEBIT CARD PURCHASE EY LLP TX,Professional Fees,Professional Fees
+POS GUSTO NET PAY SEATTLE MA,Salaries and Wages,Payroll Taxes
+ACH DEBIT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+ACH DEBIT SOUTHERN CALIF GAS,Utilities,Utilities
+PURCHASE AUTHORIZED ON 01/28 ERNST AND YOUNG CARD 2153,Professional Fees,Professional Fees
+ach debit gusto tax debit,Payroll Taxes,Payroll Taxes
+POS GUSTO TAX PAY SEATTLE CO,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE GREYSTAR MGMT IL,Rent,Rent
+DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+DEBIT CARD PURCHASE ASANA.COM IL,Software Subscriptions,Software Subscriptions
+POS SYSCO FOODS CHICAGO CA,Cost of Goods Sold,Meals and Entertainment
+ACH DEBIT EY LLP,Professional Fees,Professional Fees
+RECURRING PAYMENT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+ACH DEBIT W B MASON ,Office Supplies,Rent
+POS EY LLP BOSTON MA,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 05/10 SOCALGAS PAYMENT CARD 8304,Utilities,Utilities
+ACH DEBIT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+ACH DEBIT LIBERTY MUTUAL ,Insurance,Insurance
+RECURRING PAYMENT ASANA.COM,Software Subscriptions,Software Subscriptions
+RECURRING PAYMENT EY LLP,Professional Fees,Professional Fees
+POS GREYSTAR MGMT NEW YORK CO,Rent,Rent
+ACH DEBIT GREYSTAR MGMT,Rent,Rent
+RECURRING PAYMENT UDEMY.COM,Training and Education,Training and Education
+DEBIT CARD PURCHASE SYSCO FO TX,Cost of Goods Sold,Cost of Goods Sold
+ACH DEBIT ASANA.COM,Software Subscriptions,Software Subscriptions
+debit card purchase citi bank fee il,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE GUSTO NET PAY WA,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE SOUTHERN CALIF G CA,Utilities,Utilities
+DEBIT CARD PURCHASE LOWES.COM MA,Repairs and Maintenance,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 09/21 UDEMY INC CARD 9465,Training and Education,Training and Education
+DEBIT CARD PURCHASE GOOGLE FIBER NY,Telephone and Internet,Telephone and Internet
+RECURRING PAYMENT CITI BANK FEE,Bank Fees,Bank Fees
+UDEMY INC,Training and Education,Training and Education
+DEBIT CARD PURCHASE UNITED 0 CO,Travel Expenses,Utilities
+RECURRING PAYMENT CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE GOOGLE*ADWORDS MA,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+PURCHASE AUTHORIZED ON 10/08 LIBERTY MUTUAL INS CARD 9897,Insurance,Insurance
+PURCHASE AUTHORIZED ON 06/06 ASANA.CO CARD 3232,Software Subscriptions,Software Subscriptions
+SHOPIFY TRANSFER,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 08/12 EY LLP CARD 5156,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE GOOGLE *FIBER TX,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 12/03 LOWES.COM CARD 1874,Repairs and Maintenance,Repairs and Maintenance
+POS LIBERTY MUTUAL SEATTLE CA,Insurance,Insurance
+PURCHASE AUTHORIZED ON 03/09 CHIPOTLE ONLINE CARD 5216,Meals and Entertainment,Meals and Entertainment
+POS GOOGLE *CLOUD NEW YORK TX,Cloud Hosting,Cloud Hosting
+ernst and young,Professional Fees,Professional Fees
+POS LOWES HOME IMPROVEMENT LOS ANGELES MA,Repairs and Maintenance,Repairs and Maintenance
+GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE GOOGLE ADS CO,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT ERNST AND YOUNG,Professional Fees,Professional Fees
+RECURRING PAYMENT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+ACH DEBIT GREYSTAR MANAGEMENT,Rent,Rent
+DEBIT CARD PURCHASE SYSCO FOODS WA,Cost of Goods Sold,Meals and Entertainment
+REFUND UDEMY INC,Training and Education,Training and Education
+DEBIT CARD PURCHASE SYSCO CORP NY,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 08/27 GUSTO NE CARD 5629,Salaries and Wages,Software Subscriptions
+ACH DEBIT CITI BANK FEE,Bank Fees,Bank Fees
+RECURRING PAYMENT SYSCO FOODS,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+PURCHASE AUTHORIZED ON 04/07 LIBERTY PREMIUM CARD 2125,Insurance,Insurance
+ASANA INC,Software Subscriptions,Software Subscriptions
+POS LIBERTY  LOS ANGELES NY,Insurance,Utilities
+SYSCO CORP,Cost of Goods Sold,Service Revenue
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+RECURRING PAYMENT GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE SYSCO FOODS IL,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT SYSCO CO,Cost of Goods Sold,Salaries and Wages
+UNITED AIRLINES,Travel Expenses,Travel Expenses
+RECURRING PAYMENT GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+REFUND RECURRING PAYMENT SOUTHERN CALIF GAS,Utilities,Utilities
+DEBIT CARD PURCHASE SOUTHERN CALIF GAS CO,Utilities,Vehicle Expenses
+WB MASON,Office Supplies,Repairs and Maintenance
+PURCHASE AUTHORIZED ON 08/06 GUSTO TAX DEBIT CARD 9484,Payroll Taxes,Payroll Taxes
+DEBIT CARD PURCHASE GUSTO NET PAY IL,Salaries and Wages,Salaries and Wages
+POS GOOGLE ADS SEATTLE NY,Marketing and Advertising,Marketing and Advertising
+RECURRING PAYMENT GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+ZOHO PAYOUT,Service Revenue,Product Revenue
+GREYSTAR MGMT,Rent,Service Revenue
+ACH DEBIT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+POS LIBERTY MUTUAL INS NEW YORK IL,Insurance,Insurance
+RECURRING PAYMENT CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+UDEMY INC,Training and Education,Training and Education
+RECURRING PAYMENT UDEMY IN,Training and Education,Training and Education
+SYSCO FOODS,Cost of Goods Sold,Cost of Goods Sold
+DEBIT CARD PURCHASE CITIBANK SERVICE CHARGE IL,Bank Fees,Bank Fees
+DEBIT CARD PURCHASE GOOGLE FIB IL,Telephone and Internet,Cloud Hosting
+ACH DEBIT GOOGLE CLOUD PLATFORM,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE GOOGLE*ADWOR MA,Marketing and Advertising,Professional Fees
+SHOPIFY ,Product Revenue,Office Supplies
+ZOHO CORP,Service Revenue,Software Subscriptions
+PURCHASE AUTHORIZED ON 12/09 GUSTO TAX PAYMENT CARD 9790,Payroll Taxes,Payroll Taxes
+POS UDEMY INC BOSTON NY,Training and Education,Training and Education
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+POS LOWES.CO SEATTLE WA,Repairs and Maintenance,Repairs and Maintenance
+POS LIBERTY MUTUAL INS AUSTIN MA,Insurance,Insurance
+ACH CREDIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 05/14 SOUTHERN CAL CARD 2042,Utilities,Utilities
+PURCHASE AUTHORIZED ON 04/07 GOOGLE *C CARD 4772,Cloud Hosting,Software Subscriptions
+ACH DEBIT SYSCO CO,Cost of Goods Sold,Cost of Goods Sold
+REMOTE DEPOSIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+RECURRING PAYMENT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+POS GOOGLE *FIBER SEATTLE CA,Telephone and Internet,Telephone and Internet
+liberty mutual ins,Insurance,Insurance
+PURCHASE AUTHORIZED ON 02/22 SYSCO FOODS CARD 1872,Cost of Goods Sold,Meals and Entertainment
+ASANA INC,Software Subscriptions,Software Subscriptions
+DEPOSIT ZOHO CORP,Service Revenue,Service Revenue
+GREYSTAR MGMT,Rent,Service Revenue
+DEPOSIT SHOPIFY TRAN,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 03/01 GUSTO TA CARD 6409,Payroll Taxes,Software Subscriptions
+SHELL GAS STATION,Vehicle Expenses,Vehicle Expenses
+RECURRING PAYMENT EY LLP,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 02/16 CHIPOTLE ONLINE CARD 6570,Meals and Entertainment,Meals and Entertainment
+ASANA INC,Software Subscriptions,Software Subscriptions
+POS LOWES HOME IMPROVEMENT LOS ANGELES TX,Repairs and Maintenance,Repairs and Maintenance
+POS GOOGLE *CL CHICAGO CO,Cloud Hosting,Cloud Hosting
+udemy.com,Training and Education,Training and Education
+ACH DEBIT CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT LIBERTY MUTUAL INS,Insurance,Insurance
+PURCHASE AUTHORIZED ON 07/23 GOOGLE*ADWORDS CARD 4556,Marketing and Advertising,Marketing and Advertising
+POS GREYSTAR MGMT AUSTIN IL,Rent,Rent
+ACH DEBIT UNITED 0162345,Travel Expenses,Utilities
+REFUND PURCHASE AUTHORIZED ON 06/02 GREYSTAR MGMT CARD 1624,Rent,Rent
+DEBIT CARD PURCHASE SOCALGAS PAYMENT CA,Utilities,Utilities
+RECURRING PAYMENT GUSTO NET PA,Salaries and Wages,Payroll Taxes
+DEBIT CARD PURCHASE ERNST AND YOUNG NY,Professional Fees,Professional Fees
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE GUSTO PAYROLL CO,Salaries and Wages,Salaries and Wages
+GOOGLE ADS,Marketing and Advertising,Marketing and Advertising
+ACH CREDIT ZOHO PAYOUT,Service Revenue,Service Revenue
+PURCHASE AUTHORIZED ON 04/19 LOWES.CO CARD 4772,Repairs and Maintenance,Repairs and Maintenance
+POS UDEMY IN LOS ANGELES CO,Training and Education,Training and Education
+REMOTE DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 04/21 GUSTO TAX  CARD 3602,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+ach debit google fiber,Telephone and Internet,Telephone and Internet
+POS GUSTO PAYROLL NEW YORK CO,Salaries and Wages,Salaries and Wages
+RECURRING PAYMENT CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+POS CITI BANK FEE LOS ANGELES IL,Bank Fees,Bank Fees
+ERNST AND YOUNG,Professional Fees,Service Revenue
+RECURRING PAYMENT GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+ASANA.COM,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT MA,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+ACH CREDIT ZOHO PAYOUT,Service Revenue,Service Revenue
+DEBIT CARD PURCHASE ASANA INC CO,Software Subscriptions,Software Subscriptions
+RECURRING PAYMENT UDEMY INC,Training and Education,Training and Education
+DEPOSIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+POS EY LLP NEW YORK NY,Professional Fees,Professional Fees
+GUSTO PAYRO,Salaries and Wages,Salaries and Wages
+UNITED 0162345,Travel Expenses,Utilities
+PURCHASE AUTHORIZED ON 01/13 CHIPOTLE ONLINE CARD 7614,Meals and Entertainment,Meals and Entertainment
+PURCHASE AUTHORIZED ON 02/02 GOOGLE *CLOUD CARD 7254,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+PURCHASE AUTHORIZED ON 02/28 ASANA.COM CARD 9132,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 09/06 ASANA.COM CARD 7642,Software Subscriptions,Software Subscriptions
+ACH DEBIT W B MASON ,Office Supplies,Rent
+ACH CREDIT ZOHO CORP,Service Revenue,Service Revenue
+DEPOSIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 04/23 GUSTO TAX DEBIT CARD 7242,Payroll Taxes,Payroll Taxes
+ACH DEBIT GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+DEBIT CARD PURCHASE GREYSTAR MGMT CO,Rent,Rent
+RECURRING PAYMENT UNITED 0162345,Travel Expenses,Utilities
+SOUTHERN CALIF GAS,Utilities,Vehicle Expenses
+PURCHASE AUTHORIZED ON 01/23 GUSTO TA CARD 4911,Payroll Taxes,Software Subscriptions
+ACH DEBIT CHIPOTLE ONLINE,Meals and Entertainment,Meals and Entertainment
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+PURCHASE AUTHORIZED ON 01/13 SYSCO CORP CARD 3314,Cost of Goods Sold,Cost of Goods Sold
+ACH DEBIT CITIBANK SERVICE CHARGE,Bank Fees,Bank Fees
+ACH DEBIT UDEMY.COM,Training and Education,Training and Education
+POS CITI BANK FEE CHICAGO CA,Bank Fees,Bank Fees
+ACH DEBIT UNITED 0162345,Travel Expenses,Utilities
+DEBIT CARD PURCHASE EY LLP CO,Professional Fees,Professional Fees
+SOUTHERN CALIF GAS,Utilities,Vehicle Expenses
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+RECURRING PAYMENT CITI BANK FEE,Bank Fees,Bank Fees
+GREYSTAR MANAGEMENT,Rent,Service Revenue
+SHELL OIL,Vehicle Expenses,Vehicle Expenses
+PURCHASE AUTHORIZED ON 02/24 UDEMY INC CARD 1097,Training and Education,Training and Education
+POS SYSCO CORP DENVER CA,Cost of Goods Sold,Cost of Goods Sold
+PURCHASE AUTHORIZED ON 08/12 SHELL OIL CARD 9748,Vehicle Expenses,Vehicle Expenses
+PURCHASE AUTHORIZED ON 01/05 W B MASON CO CARD 4187,Office Supplies,Rent
+DEPOSIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+DEBIT CARD PURCHASE GOOGLE FIBER CO,Telephone and Internet,Telephone and Internet
+ACH DEBIT GOOGLE*A,Marketing and Advertising,Cloud Hosting
+POS GOOGLE FIBER AUSTIN IL,Telephone and Internet,Telephone and Internet
+CHIPOTLE MEXICAN GRILL,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE GOOGLE*ADWORD CO,Marketing and Advertising,Marketing and Advertising
+PURCHASE AUTHORIZED ON 06/04 ASANA.COM CARD 3138,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE GOOGLE*ADWORDS CA,Marketing and Advertising,Marketing and Advertising
+GUSTO NET PAY,Salaries and Wages,Salaries and Wages
+DEPOSIT ZOHO PAYOUT,Service Revenue,Service Revenue
+PURCHASE AUTHORIZED ON 11/07 EY LLP CARD 6256,Professional Fees,Professional Fees
+REFUND UDEMY.COM,Training and Education,Training and Education
+PURCHASE AUTHORIZED ON 09/10 UNITED AIRLINES CARD 6611,Travel Expenses,Travel Expenses
+ZOHO PAYOUT,Service Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 09/11 GREYSTAR MANAGEMENT CARD 2110,Rent,Rent
+ACH DEBIT GOOGLE *CLO,Cloud Hosting,Cloud Hosting
+PURCHASE AUTHORIZED ON 01/28 EY LLP CARD 5550,Professional Fees,Professional Fees
+ACH DEBIT UDEMY INC,Training and Education,Training and Education
+REFUND WB MASON,Office Supplies,Rent
+POS SOUTHERN CALI SEATTLE IL,Utilities,Utilities
+GREYSTAR MGMT,Rent,Service Revenue
+purchase authorized on 04/09 socalgas p card 0444,Utilities,Utilities
+ZOHO CORP,Service Revenue,Software Subscriptions
+POS ERNST AND YOUNG AUSTIN IL,Professional Fees,Professional Fees
+RECURRING PAYMENT SOUTHERN CALIF GAS,Utilities,Utilities
+RECURRING PAYMENT UNITED 0162345,Travel Expenses,Utilities
+DEBIT CARD PURCHASE SYSCO FOODS CO,Cost of Goods Sold,Meals and Entertainment
+RECURRING PAYMENT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE SYSCO FOODS NY,Cost of Goods Sold,Meals and Entertainment
+LIBERTY PREMIUM,Insurance,Insurance
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+PURCHASE AUTHORIZED ON 11/20 GUSTO PAYROLL CARD 8990,Salaries and Wages,Salaries and Wages
+ACH DEBIT UDEMY INC,Training and Education,Training and Education
+RECURRING PAYMENT LIBERTY ,Insurance,Utilities
+DEBIT CARD PURCHASE UDEMY.COM MA,Training and Education,Training and Education
+RECURRING PAYMENT GREYSTAR MGMT,Rent,Rent
+PURCHASE AUTHORIZED ON 05/04 GUSTO TAX PAYMENT CARD 1164,Payroll Taxes,Payroll Taxes
+ACH DEBIT LIBERTY ,Insurance,Utilities
+PURCHASE AUTHORIZED ON 12/04 GOOGLE *FIBER CARD 1702,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE CITI BANK FEE CA,Bank Fees,Bank Fees
+POS LIBERTY MUTUAL INS NEW YORK TX,Insurance,Insurance
+ach debit gusto tax pa,Payroll Taxes,Payroll Taxes
+greystar management,Rent,Rent
+POS GUSTO TAX PAYMENT LOS ANGELES CO,Payroll Taxes,Payroll Taxes
+POS SYSCO CORP AUSTIN CA,Cost of Goods Sold,Cost of Goods Sold
+RECURRING PAYMENT GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+POS SHELL OIL LOS ANGELES TX,Vehicle Expenses,Vehicle Expenses
+ACH DEBIT SOUTHERN CALIF ,Utilities,Utilities
+PURCHASE AUTHORIZED ON 03/13 CHIPOTLE MEXICAN GRILL CARD 7767,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT ERNST AND YOUNG,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT TX,Payroll Taxes,Payroll Taxes
+POS EY LLP DENVER MA,Professional Fees,Professional Fees
+PURCHASE AUTHORIZED ON 10/02 UDEMY.COM CARD 4216,Training and Education,Training and Education
+ERNST AND,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE CHIPOTLE MEXICAN GRILL NY,Meals and Entertainment,Meals and Entertainment
+DEBIT CARD PURCHASE SHELL OIL CA,Vehicle Expenses,Vehicle Expenses
+PURCHASE AUTHORIZED ON 04/13 GOOGLE *FIBER CARD 5359,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 03/13 ERNST AND YOUNG CARD 8667,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE ASANA INC TX,Software Subscriptions,Software Subscriptions
+POS ERNST AND YOUNG SEATTLE IL,Professional Fees,Professional Fees
+REMOTE DEPOSIT SHOPIFY TRANSFER,Product Revenue,Product Revenue
+RECURRING PAYMENT W B MASON CO,Office Supplies,Utilities
+SHELL OIL,Vehicle Expenses,Vehicle Expenses
+DEBIT CARD PURCHASE SYSCO CORP TX,Cost of Goods Sold,Cost of Goods Sold
+RECURRING PAYMENT GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE LOWES HOME IMPROVEMENT TX,Repairs and Maintenance,Repairs and Maintenance
+DEBIT CARD PURCHASE EY LLP MA,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE W B MASON  MA,Office Supplies,Rent
+POS CHIPOTLE ONLINE AUSTIN NY,Meals and Entertainment,Meals and Entertainment
+google ads,Marketing and Advertising,Marketing and Advertising
+DEBIT CARD PURCHASE CITIBANK SERV IL,Bank Fees,Bank Fees
+GREYSTAR MANAGEMENT,Rent,Service Revenue
+SHOPIFY PAYOUT,Product Revenue,Product Revenue
+GOOGLE FIBER,Telephone and Internet,Telephone and Internet
+ACH DEBIT LOWES HOME IMPROVEMENT,Repairs and Maintenance,Repairs and Maintenance
+POS GOOGLE *FIBER AUSTIN MA,Telephone and Internet,Telephone and Internet
+DEBIT CARD PURCHASE GOOGLE ADS CA,Marketing and Advertising,Marketing and Advertising
+PURCHASE AUTHORIZED ON 02/05 UNITED 01623 CARD 0362,Travel Expenses,Utilities
+PURCHASE AUTHORIZED ON 01/05 LIBERTY PREMIUM CARD 3055,Insurance,Insurance
+REMOTE DEPOSIT SHOPIFY TRA,Product Revenue,Product Revenue
+LIBERTY MUTUAL INS,Insurance,Insurance
+RECURRING PAYMENT GOOGLE CLOUD PLATF,Cloud Hosting,Cloud Hosting
+DEBIT CARD PURCHASE WB MASON TX,Office Supplies,Rent
+POS LOWES.COM CHICAGO MA,Repairs and Maintenance,Repairs and Maintenance
+ACH DEBIT SOUTHERN CALIF ,Utilities,Utilities
+DEBIT CARD PURCHASE SHELL GAS STATION CO,Vehicle Expenses,Vehicle Expenses
+GUSTO TAX PAYMENT,Payroll Taxes,Payroll Taxes
+RECURRING PAYMENT ASANA INC,Software Subscriptions,Software Subscriptions
+DEBIT CARD PURCHASE GOOGLE *CLOUD CA,Cloud Hosting,Cloud Hosting
+PURCHASE AUTHORIZED ON 02/01 GOOGLE *CLOUD CARD 8672,Cloud Hosting,Cloud Hosting
+ACH DEBIT CITIBANK SERVI,Bank Fees,Bank Fees
+REMOTE DEPOSIT ZOHO CORP,Service Revenue,Service Revenue
+PURCHASE AUTHORIZED ON 11/09 W B MASON CO CARD 2140,Office Supplies,Rent
+ACH DEBIT SYSCO CORP,Cost of Goods Sold,Cost of Goods Sold
+GREYSTAR MGMT,Rent,Service Revenue
+POS GREYSTAR BOSTON MA,Rent,Rent
+EY LLP,Professional Fees,Professional Fees
+CITI BANK FEE,Bank Fees,Bank Fees
+UNITED 0162345,Travel Expenses,Utilities
+PURCHASE AUTHORIZED ON 07/13 UDEMY.COM CARD 5720,Training and Education,Training and Education
+debit card purchase greystar mgmt wa,Rent,Rent
+deposit zoho payout,Service Revenue,Service Revenue
+SYSCO FOODS,Cost of Goods Sold,Cost of Goods Sold
+REFUND POS SOCALGAS PAYMENT SEATTLE MA,Utilities,Utilities
+RECURRING PAYMENT UDEMY.COM,Training and Education,Training and Education
+RECURRING PAYMENT UNITED 0162345,Travel Expenses,Utilities
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+purchase authorized on 12/23 google ads card 9406,Marketing and Advertising,Marketing and Advertising
+GOOGLE *CLOUD,Cloud Hosting,Cloud Hosting
+ASANA.COM,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 04/02 EY LLP CARD 5386,Professional Fees,Professional Fees
+REFUND RECURRING PAYMENT W B MASON CO,Office Supplies,Utilities
+RECURRING PAYMENT ASANA.COM,Software Subscriptions,Software Subscriptions
+PURCHASE AUTHORIZED ON 05/10 LOWES HOME I CARD 1048,Repairs and Maintenance,Rent
+W B MASON CO,Office Supplies,Rent
+DEBIT CARD PURCHASE LIBERTY PREMIUM CO,Insurance,Insurance
+POS CITIBANK SERVICE CHARGE CHICAGO CA,Bank Fees,Bank Fees
+ACH CREDIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+ACH DEBIT UDEMY.COM,Training and Education,Training and Education
+PURCHASE AUTHORIZED ON 09/01 SHELL OIL CARD 6984,Vehicle Expenses,Vehicle Expenses
+GOOGLE *FIBER,Telephone and Internet,Telephone and Internet
+PURCHASE AUTHORIZED ON 09/05 LOWES.COM CARD 7356,Repairs and Maintenance,Repairs and Maintenance
+GUSTO PAYROLL,Salaries and Wages,Salaries and Wages
+POS CITIBANK SERVICE CHARGE SEATTLE IL,Bank Fees,Bank Fees
+PURCHASE AUTHORIZED ON 05/15 EY LLP CARD 2401,Professional Fees,Professional Fees
+DEPOSIT SHOPIFY PAYOUT,Product Revenue,Product Revenue
+RECURRING PAYMENT ASANA.COM,Software Subscriptions,Software Subscriptions
+POS GOOGLE ADS SEATTLE WA,Marketing and Advertising,Marketing and Advertising
+DEBIT CARD PURCHASE GUSTO TAX PAYMENT MA,Payroll Taxes,Payroll Taxes
+GOOGLE*ADWORDS,Marketing and Advertising,Marketing and Advertising
+ach debit w b mason co,Office Supplies,Utilities
+ACH DEBIT LIBERTY PREMIUM,Insurance,Insurance
+PURCHASE AUTHORIZED ON 09/10 SOCALGAS PAYMENT CARD 6346,Utilities,Utilities
+PURCHASE AUTHORIZED ON 04/11 CHIPOTLE M CARD 3965,Meals and Entertainment,Meals and Entertainment
+RECURRING PAYMENT SHELL OIL,Vehicle Expenses,Cost of Goods Sold
+SYSCO CORP,Cost of Goods Sold,Service Revenue
+purchase authorized on 08/23 google cloud platform card 1671,Cloud Hosting,Cloud Hosting
+POS EY LLP SEATTLE CA,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE CITI BANK FEE MA,Bank Fees,Bank Fees
+REFUND RECURRING PAYMENT UNITED AIRLINES,Travel Expenses,Travel Expenses
+ach debit ernst and young,Professional Fees,Professional Fees
+DEBIT CARD PURCHASE SHELL OIL TX,Vehicle Expenses,Vehicle Expenses
+WB MASON,Office Supplies,Repairs and Maintenance
+POS GUSTO PAYROLL CHICAGO WA,Salaries and Wages,Salaries and Wages
+GUSTO TAX DEBIT,Payroll Taxes,Payroll Taxes
+POS GOOGLE *CLOUD SEATTLE WA,Cloud Hosting,Cloud Hosting
+RECURRING PAYMENT CITIBANK SERVICE,Bank Fees,Bank Fees
