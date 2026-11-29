@@ -4,7 +4,7 @@
 """
 
 from pathlib import Path
-
+import json
 import matplotlib
 matplotlib.use("Agg")                     # draw to a file, no window
 import matplotlib.pyplot as plt
@@ -23,6 +23,35 @@ LABELS = {"tfidf": "TF-IDF + logistic regression",
           "ft_r32": "Llama 3.2 1B + QLoRA r32 (chosen on val)"}
 
 
+
+BENCH = {"tfidf": "tfidf", "zero_shot": "zero_shot", "few_shot": "few_shot",
+         "ft_r32": "ft_r32_merged"}          # r32 is served merged
+GPU_USD_HOUR = 0.35                          # T4 on demand, an assumption: state it in the README
+CPU_USD_HOUR = 0.04                          # one CPU core
+
+
+def speed(name):
+    """p50 latency, best throughput and cost per 1,000 from results/bench/<name>.json."""
+    path = RESULTS / "bench" / f"{BENCH.get(name, '')}.json"
+    if not path.exists():
+        return {}
+    runs = json.loads(path.read_text())
+    single = next((r for r in runs if r["concurrency"] == 1), None)
+    best = max(runs, key=lambda r: r["req_per_s"])
+    price = CPU_USD_HOUR if name == "tfidf" else GPU_USD_HOUR
+    cost = price / 3600 / best["req_per_s"] * 1000
+    return {"p50 latency": f"{single['p50_ms']:.1f} ms",
+            "Throughput": f"{best['req_per_s']:.0f} req/s",
+            "Cost per 1,000": f"${cost:.5f}" if cost >= 0.00001 else "under $0.00001"}
+
+
+
+
+
+
+
+
+
 def main():
     preds = {p.stem: pd.read_csv(p, keep_default_na=False)
              for p in sorted((RESULTS / "preds").glob("*.csv"))}
@@ -37,10 +66,12 @@ def main():
             "Approach": LABELS.get(name, name),
             "Accuracy": round(s["accuracy"], 3),
             "Macro-F1": round(s["macro_f1"], 3),
-            "Invalid": f"{invalid:.1%}"
+            "Invalid": f"{invalid:.1%}",
+            **speed(name)
         })
         pass
     table = pd.DataFrame(rows).sort_values("Macro-F1")
+    table = table.fillna("—")
 
     table.to_markdown(RESULTS / "summary.md", index=False)
     print(table.to_markdown(index=False))
@@ -75,3 +106,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
