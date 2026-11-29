@@ -2,4 +2,4 @@ pandas
 faker
 scikit-learn
 matplotlib
-pytest
+pytesttabulate
