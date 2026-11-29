@@ -1,0 +1,10 @@
+[
+  {
+    "concurrency": 1,
+    "p50_ms": 0.2752919972408563,
+    "p95_ms": 0.4196250010863878,
+    "req_per_s": 43011.19824150769,
+    "avg_prompt_tokens": 0,
+    "hardware": "1 CPU core, batch of 1,038"
+  }
+]

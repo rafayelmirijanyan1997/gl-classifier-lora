@@ -10,3 +10,4 @@ adapters/
 .ipynb_checkpoints/
 *.zip
 .DS_Store
+merged/
