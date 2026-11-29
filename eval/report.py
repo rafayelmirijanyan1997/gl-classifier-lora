@@ -19,7 +19,7 @@ CHOSEN = "ft_r32"                         # picked on val in Lesson 4b
 LABELS = {"tfidf": "TF-IDF + logistic regression",
           "zero_shot": "Llama 3.2 1B, zero-shot",
           "few_shot": "Llama 3.2 1B, 5-shot",
-          "ft_r16": "Llama 3.2 1B + QLoRA r16",
+          "ft_r16": "Llama 3.2 1B + QLoRA r16 (not selected; shown for transparency)",
           "ft_r32": "Llama 3.2 1B + QLoRA r32 (chosen on val)"}
 
 
@@ -30,10 +30,7 @@ def main():
     # 1. Headline table
     rows = []
     for name, df in preds.items():
-        # TODO: s = score(df.account, df.pred)
-        #       invalid = share of df.pred that is ""
-        #       append {"Approach": LABELS.get(name, name), "Accuracy": ..., "Macro-F1": ..., "Invalid": ...}
-        #       (round to 3 decimals; show invalid as a percent)
+
         s = score(df.account, df.pred)
         invalid = (df.pred == "").mean()
         rows.append({
